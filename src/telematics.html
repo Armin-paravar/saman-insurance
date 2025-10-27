@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مشاوره و خرید بیمه بدنه کیلومتری سامان</title>
+    <link rel="icon" href="./assets/image/logo/favicon.ico" />
+    <link rel="stylesheet" href="./output.css" data-precedence="next" />
+    <link rel="stylesheet" href="./css/globals.css" />
+    <link
+      rel="stylesheet"
+      href="./css/pageCss/telematics.css"
+      data-precedence="next"
+    />
+    <link href="./css/sweetalert/sweetalert2.min.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="../fontawesome-free-6.6.0-web/css/all.min.css"
+    />
+    <link href="./css/animation/aos.css" rel="stylesheet" />
+  </head>
+  <body style="overflow: hidden">
+    <div
+      id="loading"
+      class="bg-white w-full h-screen fixed top-0 left-0 flex items-center justify-center z-[999]"
+    >
+      <div class="loader"></div>
+    </div>
+    <!-- هدر  -->
+    <header class="z-[998] sticky top-0 w-full">
+      <nav class="shadow-slate-200 shadow-sm z-[900] bg-white">
+        <div class="flex justify-between xl:px-6 p-4 items-center py-6 m-auto">
+          <div class="flex items-center">
+            <section class="flex items-center gap-4">
+              <svg
+                stroke="currentColor"
+                fill="none"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                id="nav-toggle"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="text-3xl cursor-pointer"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+              <span class="text-3xl cursor-pointer hidden" id="close-svg">
+                <img src="./assets/icon/close-svgrepo-com.svg" alt="svg" />
+              </span>
+              <a href="./index.html">
+                <img
+                  alt="لگو بیمه سامان"
+                  loading="lazy"
+                  width="250"
+                  height="250"
+                  class="opacity-80"
+                  decoding="async"
+                  data-nimg="1"
+                  style="color: transparent"
+                  src="./assets/image/logo/main-logo-without-shadow.png"
+                />
+                <!-- <h1
+                  id="logo-text"
+                  class="flex items-center justify-center xl:text-[50px] text-[47px] h-[60px] text-[#14317a]"
+                >
+                  سازمان فروش بیمه سامان
+                </h1> -->
+              </a>
+              <div id="nav-menu" class="nav__menu">
+                <div class="flex flex-col">
+                  <ul class="list-none xl:gap-8 gap-5 transition-all flex">
+                    <!--=============== DROPDOWN 1 ===============-->
+                    <li class="dropdown__item">
+                      <div
+                        href="#"
+                        class="flex items-center gap-1"
+                        id="dropdown__item"
+                      >
+                        محصولات
+                        <img
+                          src="./assets/icon/arrow-down-339.svg"
+                          alt="arrow-svg"
+                          id="arrow-1"
+                        />
+                      </div>
+                      <ul class="dropdown__menu" id="dropdown__menu">
+                        <li>
+                          <a href="#" class="dropdown__link"> ایتم 1 </a>
+                        </li>
+
+                        <li>
+                          <a href="#" class="dropdown__link"> ایتم 2 </a>
+                        </li>
+
+                        <!--=============== DROPDOWN SUBMENU ===============-->
+                        <li class="dropdown__subitem">
+                          <div class="dropdown__link" id="dropdown__subitem">
+                            ایتم 3
+                            <img
+                              src="./assets/icon/arrow-down-339.svg"
+                              alt="arrow-svg"
+                              id="arrow-2"
+                            />
+                          </div>
+
+                          <ul class="dropdown__submenu" id="dropdown__submenu">
+                            <li>
+                              <a href="#" class="dropdown__sublink"> ایتم 4 </a>
+                            </li>
+
+                            <li>
+                              <a href="#" class="dropdown__sublink"> ایتم 5 </a>
+                            </li>
+
+                            <li>
+                              <a href="#" class="dropdown__sublink"> ایتم 6 </a>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >شعب و نمایندگان</a
+                      >
+                    </li>
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >خدمات الکترونیکی</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        class="gap-1 items-center justify-center"
+                        href="./ContactUs.html"
+                        >ارتباط با ما</a
+                      >
+                    </li>
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >اخبار</a
+                      >
+                    </li>
+
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >باشگاه مشتریان</a
+                      >
+                    </li>
+                    <li class="login">
+                      <a
+                        class="transition-all flex hover:bg-blue-600 hover:bg-opacity-15 items-center justify-center gap-1 p-2 text-[15px] text-blue-800 border-blue-800 border rounded-full"
+                        href="./login.html"
+                        >ورود / ثبت نام<svg
+                          stroke="currentColor"
+                          fill="currentColor"
+                          stroke-width="0"
+                          viewBox="0 0 24 24"
+                          class="text-lg"
+                          height="1em"
+                          width="1em"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <g id="Login">
+                            <g>
+                              <path
+                                d="M20.944,18.432a2.577,2.577,0,0,1-2.729,2.5c-2.153.012-4.307,0-6.46,0a.5.5,0,0,1,0-1c2.2,0,4.4.032,6.6,0,1.107-.016,1.589-.848,1.589-1.838V5.63a1.545,1.545,0,0,0-.969-1.471,3.027,3.027,0,0,0-1.061-.095H11.755a.5.5,0,0,1,0-1c2.225,0,4.465-.085,6.688,0a2.566,2.566,0,0,1,2.5,2.67Z"
+                              ></path>
+                              <path
+                                d="M15.794,12.354a.459.459,0,0,0,.138-.312A.3.3,0,0,0,15.938,12a.29.29,0,0,0-.006-.041.455.455,0,0,0-.138-.313L12.125,7.978a.5.5,0,0,0-.707.707L14.234,11.5H3.492a.5.5,0,0,0,0,1H14.234l-2.816,2.815a.5.5,0,0,0,.707.707Z"
+                              ></path>
+                            </g>
+                          </g>
+                        </svg>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <span id="close-navbar" class="hidden"></span>
+              </div>
+            </section>
+          </div>
+
+          <section class="login-lg items-center justify-center hidden">
+            <a
+              class="transition-all hover:bg-blue-600 hover:bg-opacity-15 flex items-center justify-center gap-1 p-2 text-[13px] md:text-[15px] text-blue-800 border-blue-800 border rounded-full"
+              href="./login.html"
+              >ورود / ثبت نام<svg
+                stroke="currentColor"
+                fill="currentColor"
+                stroke-width="0"
+                viewBox="0 0 24 24"
+                class="text-lg"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g id="Login">
+                  <g>
+                    <path
+                      d="M20.944,18.432a2.577,2.577,0,0,1-2.729,2.5c-2.153.012-4.307,0-6.46,0a.5.5,0,0,1,0-1c2.2,0,4.4.032,6.6,0,1.107-.016,1.589-.848,1.589-1.838V5.63a1.545,1.545,0,0,0-.969-1.471,3.027,3.027,0,0,0-1.061-.095H11.755a.5.5,0,0,1,0-1c2.225,0,4.465-.085,6.688,0a2.566,2.566,0,0,1,2.5,2.67Z"
+                    ></path>
+                    <path
+                      d="M15.794,12.354a.459.459,0,0,0,.138-.312A.3.3,0,0,0,15.938,12a.29.29,0,0,0-.006-.041.455.455,0,0,0-.138-.313L12.125,7.978a.5.5,0,0,0-.707.707L14.234,11.5H3.492a.5.5,0,0,0,0,1H14.234l-2.816,2.815a.5.5,0,0,0,.707.707Z"
+                    ></path>
+                  </g>
+                </g>
+              </svg>
+            </a>
+          </section>
+        </div>
+      </nav>
+    </header>
+    <main class="pattern relative overflow-hidden">
+      <!-- بنر -->
+      <section
+        class="flex mt-4 sm:mt-0 items-center md:flex-row flex-col banner w-full justify-between lg:max-h-[700px] overflow-hidden"
+      >
+        <div
+          class="flex flex-col items-center px-3 w-full sm:w-[calc(100%-200px)] justify-center gap-5 sm:gap-8"
+          data-aos="fade-left"
+          data-aos-duration="600"
+        >
+          <div class="flex flex-col sm:ml-0 ml-6 lg:gap-5 gap-3 items-center">
+            <h1 class="xl:text-4xl lg:text-3xl text-justify text-2xl">
+              بیــــــمه بدنه کیلومتری
+            </h1>
+            <div class="typewriter">
+              <div>
+                <p class="sm:text-[20px] text-lg text-blue-800">
+                  همان بیمه نامه بدنه با قیمت کمتر
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="md:text-lg justify-center lg:justify-start flex items-center gap-1 sm:gap-3"
+          >
+            برای
+            <a href="#" class="button-82-pushable" role="button">
+              <span class="button-82-shadow"></span>
+              <span class="button-82-edge"></span>
+              <span class="button-82-front text-center">
+                خرید آنلاین / تمدید</span
+              >
+            </a>
+            کلیک کنید
+          </div>
+          <button id="btn-moshavere" class="button-57" role="button">
+            <span class="text">نیاز به مشاوره داری؟</span><span>کلیک کنید</span>
+          </button>
+        </div>
+
+        <img
+          class="pointer-events-none lg:-translate-y-14 -scale-x-100 select-none lg:w-[690px] xl:w-[750px] md:w-[440px] w-full"
+          src="./assets/image/banner/pngwing.com (1).png"
+          alt="بنر صفحه بیمه بدنه کیلومتری"
+        />
+      </section>
+      <div class="px-4 max-w-[1300px] m-auto gap-10 flex flex-col">
+        <!-- درباره بیمه بدنه -->
+        <section
+          class="flex lg:flex-row flex-col-reverse items-center gap-4 justify-between overflow-hidden"
+        >
+          <div class="relative">
+            <div
+              class="flex animate-bounce-custom animation-delay mt-4 sm:gap-1 mr-2 absolute z-10 items-center justify-center bg-white shadow sm:w-[110px] sm:py-7 w-[90px] py-5 rounded-full"
+            >
+              <img
+                src="./assets/icon/flag.png"
+                alt="پرچم"
+                class="w-[40px] mr-1"
+              />
+              <div
+                class="flex sm:ml-0 ml-4 items-center justify-center flex-col"
+              >
+                <h4 class="sm:text-lg">۱۲,۰۰۰</h4>
+                <span>کیلومتر</span>
+              </div>
+            </div>
+            <div
+              class="flex animate-bounce-custom animation-delay left-1/2 mb-4 bottom-0 mt-4 sm:gap-1 mr-2 absolute z-10 items-center justify-center bg-white shadow sm:w-[110px] sm:py-7 w-[90px] py-5 rounded-full"
+            >
+              <img
+                src="./assets/icon/flag.png"
+                alt="پرچم"
+                class="w-[40px] mr-1"
+              />
+              <div
+                class="flex sm:ml-0 ml-4 items-center justify-center flex-col"
+              >
+                <h4 class="sm:text-lg">۵,۰۰۰</h4>
+                <span class="">کیلومتر</span>
+              </div>
+            </div>
+            <div
+              class="flex animate-bounce-custom animation-delay left-0 top-[40%] mt-4 sm:gap-1 mr-2 absolute z-10 items-center justify-center bg-white shadow sm:w-[110px] sm:py-7 w-[90px] py-5 rounded-full"
+            >
+              <img src="./assets/icon/flag.png" alt="پرچم" width="40" />
+              <div
+                class="flex sm:ml-0 ml-2 items-center justify-center flex-col"
+              >
+                <h4 class="sm:text-lg">۸,۰۰۰</h4>
+                <span>کیلومتر</span>
+              </div>
+            </div>
+            <!--  -->
+            <img
+              class="pointer-events-none select-none w-full md:w-[550px]"
+              src="./assets/image/banner/pngwing.com.png"
+              alt="بنر توضیح بیمه بدنه"
+            />
+          </div>
+          <div
+            class="flex flex-col justify-center gap-3 lg:max-w-[600px]"
+            data-aos="fade-right"
+            data-aos-duration="600"
+          >
+            <div class="flex flex-col gap-2">
+              <h2 class="md:text-2xl text-lg">
+                بیمه بدنه پیمایشی (کیلومتری) چیست؟
+              </h2>
+              <span class="w-20 h-[3px] bg-blue-800"></span>
+            </div>
+            <p
+              class="text-justify text-gray-700 text-sm sm:text-lg leading-8 sm:leading-[35px]"
+            >
+              بسیاری از بیمه‌گذارانی که خودرو خود را بیمه بدنه می‌کنند و حق بیمه
+              را به طور کامل پرداخت می‌نمایند، به اندازه 15 هزار کیلومتری که
+              میزان متوسط بیمه‌نامه بدنه است، از آن استفاده نمی‌کنند. بنابراین
+              بیمه سامان تصمیم به طراحی محصولی گرفت تا براساس تشخیص بیمه‌گذار
+              مبنی بر تردد با خودرو در سه مسافت
+              <strong class="text-blue-700">5</strong>،
+              <strong class="text-blue-700">8</strong> و
+              <strong class="text-blue-700">12</strong> هزار کیلومتر، حق بیمه
+              متناسب با میزان استفاده از خودرو و نیاز خود پرداخت نماید و هزینه
+              کمتری به منظور دریافت بیمه‌نامه بدنه متقبل گردد.
+            </p>
+          </div>
+        </section>
+        <!-- مزیت خرید بیمه بدنه کیلومتری -->
+        <section class="slick my-10" id="moreaboutus">
+          <div
+            class="flex flex-col text-center items-center justify-center gap-2 md:gap-3 mb-6"
+          >
+            <h2 class="md:text-2xl text-lg">
+              مزیت های خرید بیمه بدنه کیلومتری
+            </h2>
+            <span
+              data-aos="fade-up"
+              data-aos-duration="600"
+              class="md:w-48 w-36 h-[3px] bg-blue-800"
+            ></span>
+          </div>
+          <table>
+            <tr>
+              <td>
+                <ul>
+                  <li data-aos="fade-left" data-aos-duration="700">
+                    <img src="./assets/icon/calendar.png" alt="" width="50" />
+                    <p class="text-blue-950">
+                      امکان خرید بیمه نامه یکساله و کوتاه مدت (کمتر از یکسال)
+                    </p>
+                  </li>
+                  <li data-aos="fade-left" data-aos-duration="900">
+                    <img src="./assets/icon/meter.png" alt="" width="50" />
+                    <p class="text-blue-950">
+                      امکان صدور به دو روش با دستگاه کیلومتر شمار (تلمتیکس) یا
+                      بدون دستگاه کیلومتر شمار (تلمتیکس)
+                    </p>
+                  </li>
+                  <li data-aos="fade-left" data-aos-duration="1100">
+                    <img src="./assets/icon/refresh.png" alt="" width="50" />
+
+                    <p class="text-blue-950">
+                      امکان شارژ کیلومتر در صورت اتمام بسته خریداری شده
+                    </p>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <div class="card" data-aos="fade-up" data-aos-duration="1100">
+                  <div
+                    class="shadow rounded-xl w-full flex items-center flex-col text-center justify-center gap-2"
+                  >
+                    <img
+                      src="./assets/image/banner/twoHand-car.jpg"
+                      alt=""
+                      class="rounded-xl"
+                    />
+                  </div>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li
+                    class="flex-row-reverse"
+                    data-aos="fade-right"
+                    data-aos-duration="700"
+                  >
+                    <img src="./assets/icon/list.png" alt="" width="50" />
+
+                    <p class="text-right text-blue-950">
+                      ارائه بسته های مختلف ۵، ۸ و ۱۲ هزار کیلومتری برای مدت یک
+                      سال و یا کمتر از آن با تمامی پوشش‌ها‌ی بیمه نامه عادی بدنه
+                    </p>
+                  </li>
+
+                  <li
+                    class="flex-row-reverse"
+                    data-aos="fade-right"
+                    data-aos-duration="700"
+                  >
+                    <img src="./assets/icon/sale.png" alt="" width="50" />
+
+                    <p class="text-right text-blue-950">
+                      امکان بهره مندی از تخفیف عدم خسارت بیمه نامه بدنه قبلی
+                    </p>
+                  </li>
+                  <li
+                    class="flex-row-reverse"
+                    data-aos="fade-right"
+                    data-aos-duration="1100"
+                  >
+                    <img
+                      src="./assets/icon/car-accident.png"
+                      alt=""
+                      width="50"
+                    />
+
+                    <p class="text-right text-blue-950">
+                      پوشش خطرات در حال حرکت و خطرات ساکن و درجا (تصادفات در حال
+                      حرکت و حادثه های ماشین های پارک شده)
+                    </p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </section>
+        <!-- مقایسه نرخ بیمه عادی با نرخ بیمه پیمایشی یا کیلومتری -->
+        <section class="py-10">
+          <div
+            class="flex flex-col text-center items-center justify-center gap-2 md:gap-3 mb-9"
+          >
+            <h2 class="md:text-2xl sm:text-lg">
+              مقایسه نرخ بیمه عادی با نرخ بیمه کیلومتری
+            </h2>
+            <span
+              data-aos="fade-up"
+              data-aos-duration="400"
+              class="md:w-56 w-36 h-[3px] bg-blue-800"
+            ></span>
+          </div>
+          <div
+            class="flex lg:flex-row flex-col items-center justify-center sm:gap-10 gap-8"
+          >
+            <!-- ۲۲/۰۰۰/۰۰۰/۰۰۰ ریال -->
+            <div
+              data-aos="fade-left"
+              data-aos-duration="600"
+              style="box-shadow: rgba(99, 99, 99, 0.329) 0px 2px 8px 0px"
+              class="flex rounded-xl sm:max-w-[450px] text-[13px] sm:text-[16px] flex-col gap-0 w-full items-center"
+            >
+              <div
+                class="rounded-t-lg flex items-center justify-center gap-2 flex-col p-3 text-[16px] bg-white w-full text-center"
+              >
+                <img
+                  width="50"
+                  src="./assets/image/banner/car-icon-moghyese.png"
+                  alt=""
+                />
+                <span>ارزش خودرو </span>
+                <span class="text-lg text-blue-900">۲۲/۰۰۰/۰۰۰/۰۰۰ ریال </span>
+              </div>
+
+              <div
+                class="bg-blue-100 p-3 w-full text-center flex justify-between"
+              >
+                <p class="text-right items-center flex justify-center gap-1">
+                  <i class="fas fa-exclamation-circle text-red-600 text-lg"></i>
+                  مبلغ حق بیمه بدنه عادی
+                </p>
+                <span class="min-w-fit">750.000.000 ریال </span>
+              </div>
+              <div class="bg-white p-3 w-full text-center flex justify-center">
+                <p class="text-right items-center flex justify-center gap-1">
+                  <i class="far fa-check-circle text-lg text-green-600"></i>
+                  مبلغ حق بیمه بدنه ( کیلومتری )
+                </p>
+              </div>
+              <div
+                class="bg-blue-100 p-3 w-full text-center flex justify-between"
+              >
+                <p>۵۰۰۰ کیلومتر</p>
+                <span>۵۶/۷۷۵/۴۹۶ ریال </span>
+              </div>
+              <div class="bg-white p-3 w-full text-center flex justify-between">
+                <p>۸۰۰۰ کیلومتر</p>
+                <span>۸۰/۵۲۳/۶۴۹ ریال </span>
+              </div>
+              <div
+                class="bg-blue-100 p-3 w-full text-center flex justify-between"
+              >
+                <p>۱۲۰۰۰ کیلومتر</p>
+                <span>۱۰۴/۲۷۰/۶۳۷ ریال </span>
+              </div>
+            </div>
+            <!-- ۷/۵۰۰/۰۰۰/۰۰۰ ریال -->
+            <div
+              data-aos="fade-right"
+              data-aos-duration="600"
+              style="box-shadow: rgba(99, 99, 99, 0.329) 0px 2px 8px 0px"
+              class="flex rounded-xl sm:max-w-[450px] text-[13px] sm:text-[16px] flex-col gap-0 w-full items-center"
+            >
+              <div
+                class="rounded-t-lg flex items-center justify-center gap-2 flex-col p-3 text-[16px] bg-white w-full text-center"
+              >
+                <img
+                  width="50"
+                  src="./assets/image/banner/car-icon-moghyese.png"
+                  alt=""
+                />
+                <span>ارزش خودرو </span>
+                <span class="text-lg text-blue-900">۷/۵۰۰/۰۰۰/۰۰۰ ریال </span>
+              </div>
+
+              <div
+                class="bg-blue-100 p-3 w-full text-center flex justify-between"
+              >
+                <p class="text-right items-center flex justify-center gap-1">
+                  <i class="fas fa-exclamation-circle text-red-600 text-lg"></i>
+                  مبلغ حق بیمه بدنه عادی
+                </p>
+                <span class="min-w-fit">۴۶/۱۵۰/۸۰۵ ریال </span>
+              </div>
+              <div class="bg-white p-3 w-full text-center flex justify-center">
+                <p class="text-right items-center flex justify-center gap-1">
+                  <i class="far fa-check-circle text-lg text-green-600"></i>
+                  مبلغ حق بیمه بدنه ( کیلومتری )
+                </p>
+              </div>
+              <div
+                class="bg-blue-100 p-3 w-full text-center flex justify-between"
+              >
+                <p>۵۰۰۰ کیلومتر</p>
+                <span>۱۸/۸۹۸/۳۰۰ ریال </span>
+              </div>
+              <div class="bg-white p-3 w-full text-center flex justify-between">
+                <p>۸۰۰۰ کیلومتر</p>
+                <span>۲۶/۶۹۲/۷۸۹ ریال </span>
+              </div>
+              <div
+                class="bg-blue-100 p-3 w-full text-center flex justify-between"
+              >
+                <p>۱۲۰۰۰ کیلومتر</p>
+                <span>۳۶/۴۸۶/۶۹۶ ریال </span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- دستگاه دور وَرز (کیلومترشمار) -->
+        <section class="my-6">
+          <div
+            class="flex flex-col text-center items-center justify-center gap-2 md:gap-3 mb-4"
+          >
+            <h2 class="md:text-2xl sm:text-lg">
+              دستگاه دور وَرز (کیلومترشمار) چیست؟
+            </h2>
+            <span
+              data-aos="fade-up"
+              data-aos-duration="400"
+              class="md:w-52 w-44 h-[3px] bg-blue-800"
+            ></span>
+          </div>
+          <div>
+            <img
+              src="./assets/image/banner/car1-Photoroom.png"
+              class="flex items-center justify-center m-auto mb-6"
+              alt=""
+            />
+            <div class="grid sm:grid-cols-2 grid-cols-1 gap-4">
+              <p
+                data-aos="zoom-in-left"
+                data-aos-duration="600"
+                class="bg-white shadow rounded-lg p-2 text-justify"
+              >
+                <span class="text-blue-700">1. </span>در بیمه‌نامه بدنه پیمایشی،
+                کیلومتراژ مصرفی توسط دستگاه نصب‌شده بر روی وسیله نقلیه مورد
+                محاسبه متراژی قرار می‌گیرد.این دستگاه در هنگام بازدید اولیه از
+                خودرو، در وسیله نقلیه شخصی متقاضی نصب می‌گردد و در صورت عدم
+                تمدید بیمه‌نامه بدنه پیمایشی و عودت دستگاه کیلومتر‌شمار 10% مبلغ
+                حق بیمه تا سقف 2 میلیون ریال به بیمه‌گذار برگشت داده می‌شود.
+              </p>
+              <p
+                data-aos="zoom-in-right"
+                data-aos-duration="600"
+                class="bg-white shadow rounded-lg p-2 text-justify"
+              >
+                <span class="text-blue-700">2. </span>این وسیله (دستگاه) که
+                صرفاً جهت نظارت کیلومتر مصرفی است، این امکان را ایجاد می‌نماید
+                تا در صورت نزدیک بودن به اتمام کیلومتر مصرفی، نسبت به ارسال
+                پیامک اتمام مقدار کیلومتر مصرفی برای شخص، اطلاع‌رسانی را انجام
+                دهد تا بیمه‌گذار نسبت به اخذ الحاقیه و خرید بسته جدید در صورت
+                نیاز اقدام نماید.لازم به ذکر است که مراتب درخواست افزایش کیلومتر
+                و خرید بسته مازاد باید قبل از اتمام کیلومتر بسته خریداری شده
+                انجام پذیرد و در غیر اینصورت می‌بایست بازدید مجدد صورت گیرد.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- فرم مشاوره -->
+      <section id="moshavere" class="shadow relative">
+        <div
+          class="max-w-[1300px] m-auto flex flex-col gap-4 mt-10 p-4 rounded-xl"
+        >
+          <div class="flex flex-col gap-2 sm:gap-3 xl:m-0 mb-2">
+            <h2
+              class="z-0 xl:text-[25px] md:text-2xl sm:text-[20px] text-[18px]"
+            >
+              فرم درخواست مشاوره
+            </h2>
+            <span class="z-0 w-14 h-[3px] bg-blue-800"></span>
+          </div>
+          <h3 class="z-0 mb-5 text-sm sm:text-[16px] text-gray-800">
+            جهت دریافت مشاوره تلفنی رایگان، لطفاً فرم زیر را تکمیل و ارسال
+            نمایید.
+          </h3>
+
+          <form class="z-0">
+            <div class="flex flex-col">
+              <div class="flex flex-wrap md:gap-5">
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    for="name"
+                    class="flex items-center justify-center gap-1"
+                    >نام و نام خانوادگی
+                    <span class="text-red-600 mt-2 text-lg">*</span></label
+                  >
+                  <input type="text" id="name" name="name" />
+                </div>
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    class="flex items-center justify-center gap-1"
+                    for="nationalId"
+                    >کد ملی
+                    <span class="text-red-600 mt-2 text-lg">*</span>
+                  </label>
+                  <input type="text" id="nationalId" name="nationalId" />
+                </div>
+              </div>
+              <div class="flex flex-wrap md:gap-5">
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    for="mahsole"
+                    class="flex items-center justify-center gap-1"
+                    >محصول مورد نظر
+                    <span class="text-red-600 mt-2 text-lg">*</span></label
+                  >
+                  <select id="mahsole" name="mahsole">
+                    <option value="0"></option>
+                    <option value="1">بیمه نامه بدنه کیلومتری</option>
+                  </select>
+                </div>
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    class="flex items-center justify-center gap-1"
+                    for="phoneNumber"
+                    >تلفن همراه
+                    <span class="text-red-600 mt-2 text-lg">*</span>
+                  </label>
+                  <input type="tel" id="phonenumber" name="phoneNumber" />
+                </div>
+              </div>
+              <div class="flex flex-wrap md:gap-5">
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    class="flex items-center justify-center gap-1"
+                    for="ostan"
+                    >استان محل سکونت
+                    <span class="text-red-600 mt-2 text-lg">*</span>
+                  </label>
+                  <select
+                    id="provinces"
+                    name="state"
+                    onChange="irancitylist(this.value);"
+                  >
+                    <option value="0">لطفا استان را انتخاب نمایید</option>
+                    <option value="تهران">تهران</option>
+                    <option value="گیلان">گیلان</option>
+                    <option value="آذربایجان شرقی">آذربایجان شرقی</option>
+                    <option value="خوزستان">خوزستان</option>
+                    <option value="فارس">فارس</option>
+                    <option value="اصفهان">اصفهان</option>
+                    <option value="خراسان رضوی">خراسان رضوی</option>
+                    <option value="قزوین">قزوین</option>
+                    <option value="سمنان">سمنان</option>
+                    <option value="قم">قم</option>
+                    <option value="مرکزی">مرکزی</option>
+                    <option value="زنجان">زنجان</option>
+                    <option value="مازندران">مازندران</option>
+                    <option value="گلستان">گلستان</option>
+                    <option value="اردبیل">اردبیل</option>
+                    <option value="آذربایجان غربی">آذربایجان غربی</option>
+                    <option value="همدان">همدان</option>
+                    <option value="کردستان">کردستان</option>
+                    <option value="کرمانشاه">کرمانشاه</option>
+                    <option value="لرستان">لرستان</option>
+                    <option value="بوشهر">بوشهر</option>
+                    <option value="کرمان">کرمان</option>
+                    <option value="هرمزگان">هرمزگان</option>
+                    <option value="چهارمحال و بختیاری">
+                      چهارمحال و بختیاری
+                    </option>
+                    <option value="یزد">یزد</option>
+                    <option value="سیستان و بلوچستان">سیستان و بلوچستان</option>
+                    <option value="ایلام">ایلام</option>
+                    <option value="کهگلویه و بویراحمد">
+                      کهگلویه و بویراحمد
+                    </option>
+                    <option value="خراسان شمالی">خراسان شمالی</option>
+                    <option value="خراسان جنوبی">خراسان جنوبی</option>
+                    <option value="البرز">البرز</option>
+                  </select>
+                </div>
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    for="shahr"
+                    class="flex items-center justify-center gap-1"
+                    >شهر محل سکونت
+                    <span class="text-red-600 mt-2 text-lg">*</span></label
+                  >
+                  <select name="city" id="city">
+                    <option value="0">لطفا استان را انتخاب نمایید</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field w-full">
+                <label
+                  for="tozih"
+                  class="flex items-center justify-center gap-1"
+                  >توضیحات
+                  <span class="text-red-600 mt-2 text-lg">*</span></label
+                >
+                <textarea
+                  class="w-full"
+                  rows="4"
+                  name="tozih"
+                  id="tozih"
+                ></textarea>
+              </div>
+              <div
+                class="flex sm:items-end items-center justify-center sm:justify-end"
+              >
+                <button class="btn-submit" type="submit">
+                  ثبت درخواست مشاوره
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+      <div class="p-4 max-w-[1300px] my-7 m-auto lg:gap-10 gap-4 flex flex-col">
+        <!-- سوالات متداول -->
+        <section>
+          <div class="flex flex-col gap-1 sm:gap-2 xl:m-0 mb-2">
+            <h2 class="xl:text-[25px] md:text-2xl sm:text-[20px] text-[18px]">
+              سوالات متداول
+            </h2>
+            <span class="w-14 h-[3px] bg-blue-800"></span>
+          </div>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <span class="accordion-title"
+                  >مدارک لازم جهت دریافت خسارت
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul class="p-2 list-disc mr-2">
+                  <li>کارت خودرو</li>
+                  <li>گواهینامه راننده مقصر</li>
+                  <li>کارت ملی مالک خودرو</li>
+                  <li>بیمه نامه شخص ثالث معتبر</li>
+                  <li>بیمه نامه بدنه</li>
+                  <li>کروکی یا گزارش پلیس و مدارک مقامات قضایی و انتظامی</li>
+                </ul>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <span class="accordion-title"
+                  >آیا بیمه بدنه را برای مدت زمان کمتر از یکسال می‌توان خریداری
+                  کرد؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  با توجه به شرایط اقتضائی توسط شعبه یا ستاد در خصوص صدور
+                  بیمه‌نامه‌های کوتاه مدت تصمیم‌گیری می‌شود.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <span class="accordion-title"
+                  >در بیمه‌های بدنه آیا سند باید به نام بیمه‌گذار باشد؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  خیر، در صورتیکه بیمه گذار با مالک یکسان نباشد، نام مالک
+                  می‌بایست در ذینفع ثبت گردد.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-2" aria-expanded="false">
+                <span class="accordion-title">
+                  آیا شیشه جلوی اتومبیل شامل بیمه بدنه می‌شود؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  در صورت شکست شیشه در حادثه تحت پوشش قرار خواهد گرفت اما در
+                  صورتی که شیشه به تنهایی و در نتیجه عاملی جز حادثه شکسته باشد
+                  می‌بایست پوشش اضافی شکست شیشه به تنهایی (به جز حادثه) نیز
+                  خریداری گردد.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-3" aria-expanded="false">
+                <span class="accordion-title"
+                  >در صورت افزایش قیمت خودرو بعد از خرید بیمه‌نامه، آیا خسارت به
+                  نرخ روز پرداخت می‌شود؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  طبق ماده 10 قانون بیمه مصوب سال 1316 بیمه‌گذار می‌بایست مال
+                  خود را به ارزش روز بیمه نماید لذا در صورت افزایش قیمت خودرو
+                  می‌بایست مراتب را به بیمه‌گر اطلاع دهد و در این خصوص الحاقیه
+                  افزایش سرمایه خودرو دریافت نماید و یا ضمن خرید بیمه‌نامه بدنه
+                  پوشش اضافی افزایش ارزش خودرو در مبالغ 25%، 50% و 100% ارزش روز
+                  خودرو را خریداری نماید در غیر اینصورت به نسبت ارزش بیمه شده
+                  خسارت پرداخت شد.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-2" aria-expanded="false">
+                <span class="accordion-title">
+                  وظیفه بیمه‌گذار در هنگام بروز تصادف چیست؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  مطابق ماده 15 قانون بیمه مصوب سال 1316 بیمه‌گذار باید اولین
+                  زمان ممکن و منتهی به پنج روز از تاریخ اطلاع خود از وقوع حادثه،
+                  بیمه‌گر را مطلع سازد، در غیر این صورت بیمه‌گر مسئول نخواهد
+                  بود، مگر آنکه بیمه‌گذار ثابت کند که به واسطه حوادثی که خارج از
+                  اختیار او بوده است اطلاع به بیمه‌گر در مدت مقرر برای او مقدور
+                  نبوده است.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-4" aria-expanded="false">
+                <span class="accordion-title">
+                  تخفیف عدم خسارت بیمه بدنه چند درصد می‌باشد؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  سال اول 25% - سال دوم 35% - سال سوم 45% - سال چهارم و بیشتر
+                  60%
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-5" aria-expanded="false">
+                <span class="accordion-title">
+                  حداکثر سقف تعهد بیمه بدنه سامان برای سرقت لوازم اتومبیل چقدر
+                  است؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  حداکثر تعهد بیمه‌گر برای لوازم و قطعات اضافی 20% ارزش خودرو
+                  می‌باشد.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-5" aria-expanded="false">
+                <span class="accordion-title">
+                  حق بیمه در بیمه بدنه چگونه تعیین می‌شود؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  حق بیمه در بیمه‌نامه بدنه اتومبیل بر اساس ارزش روز خودرو و با
+                  توجه به پوشش‌های مورد نظر بیمه‌گذار تعیین می‌گردد.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-5" aria-expanded="false">
+                <span class="accordion-title">
+                  آیا بیمه‌نامه بدنه اتومبیل را می‌توان به اتومبیل دیگری انتقال
+                  داد؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  بیمه‌گذار می‌تواند تخفیفات بیمه بدنه خود را به خودروی دیگری که
+                  مالک آن است یا خودروی همسر، پدر، مادر و فرزند انتقال دهد.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <!-- بازگشت به بالا -->
+    <button class="button-back" id="bazgasht">
+      <svg class="svgIcon" viewBox="0 0 384 512">
+        <path
+          d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
+        ></path>
+      </svg>
+    </button>
+    <!-- فوتر -->
+    <footer
+      class="bg-white relative z-20 text-white border-t-gray-300 border-t overflow-hidden"
+    >
+      <div
+        class="absolute inset-x-0 -z-10 top-[-10rem] transform-gpu overflow-hidden sm:top-[-10rem]"
+        aria-hidden="true"
+      >
+        <div
+          class="relative aspect-[10/1000] w-full max-w-none bg-gradient-to-l opacity-90 from-[#0b216d] to-[#0284fc] left-0"
+        ></div>
+      </div>
+      <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="lg:flex md:justify-between">
+          <div
+            class="w-full lg:max-w-[300px] flex gap-4 lg:gap-0 flex-col lg:justify-evenly p-2 mb-6 lg:mb-0"
+          >
+            <div
+              class="w-full lg:max-w-[300px] flex gap-4 lg:gap-0 flex-col lg:justify-evenly p-2 mb-6 lg:mb-0"
+            >
+              <div class="flex items-center mb-2">
+                <img
+                  alt="لگو بیمه سامان"
+                  loading="lazy"
+                  width="160"
+                  height="64"
+                  decoding="async"
+                  data-nimg="1"
+                  class="bg-white p-2 rounded-xl w-[70px]"
+                  style="color: transparent"
+                  src="./assets/image/logo/main.webp"
+                />
+              </div>
+              <p class="text-[16px] ml-6 md:text-justify">
+                ارائه خدمات بیمه‌ای متنوع و با کیفیت به اشخاص حقیقی و حقوقی در
+                منطقه با رویکرد نوآورانه، ماموریت ما در راه رسیدن به آرمان و چشم
+                انداز بیمه سامان است.
+              </p>
+            </div>
+          </div>
+          <div class="w-full grid gap-8 md:gap-2 sm:grid-cols-2 md:grid-cols-3">
+            <div class="flex flex-col gap-2">
+              <a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  ><svg
+                    stroke="currentColor"
+                    fill="currentColor"
+                    stroke-width="0"
+                    viewBox="0 0 24 24"
+                    class="text-3xl"
+                    height="1em"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g id="Link">
+                      <g>
+                        <path
+                          d="M10.9,8a4.055,4.055,0,0,1,1.352.135,2.511,2.511,0,0,1-.7,4.863.5.5,0,0,0,0,1,3.508,3.508,0,0,0,2.944-5.2A3.557,3.557,0,0,0,11.434,7H5.59A3.5,3.5,0,0,0,5.4,14c.724.041,1.458,0,2.183,0a.5.5,0,0,0,0-1h0c-1.323,0-2.915.262-3.891-.843A2.522,2.522,0,0,1,5.59,8Z"
+                        ></path>
+                        <path
+                          d="M18.41,17a3.5,3.5,0,0,0,.192-6.994c-.724-.041-1.458,0-2.183,0a.5.5,0,0,0,0,1h0c1.323,0,2.915-.262,3.891.843A2.522,2.522,0,0,1,18.41,16H13.1a4.055,4.055,0,0,1-1.352-.135,2.511,2.511,0,0,1,.7-4.863.5.5,0,0,0,0-1,3.508,3.508,0,0,0-2.944,5.2A3.557,3.557,0,0,0,12.566,17Z"
+                        ></path>
+                      </g>
+                    </g></svg
+                  >لینک های پربازدید</span
+                ></a
+              >
+              <a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="./aboutUs.html"
+              >
+                <span class="flex items-center gap-1"> درباره ما </span>
+              </a>
+              <a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="./faq.html"
+                ><span class="flex items-center gap-1">سوالات متداول</span></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >دریافت نمایندگی بیمه سامان</span
+                ></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >شعب و مراکز پرداخت خسارت</span
+                ></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >ثبت انتقادات و نارضایتی ها</span
+                ></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >آیین‌نامه گزارشگری و افشای اطلاعات</span
+                ></a
+              >
+            </div>
+            <div>
+              <div class="w-full flex flex-col gap-2">
+                <a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="#"
+                  ><span class="flex items-center gap-1"
+                    ><svg
+                      stroke="currentColor"
+                      fill="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 512 512"
+                      class="text-3xl"
+                      height="1em"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M436.9 364.8c-14.7-14.7-50-36.8-67.4-45.1-20.2-9.7-27.6-9.5-41.9.8-11.9 8.6-19.6 16.6-33.3 13.6-13.7-2.9-40.7-23.4-66.9-49.5-26.2-26.2-46.6-53.2-49.5-66.9-2.9-13.8 5.1-21.4 13.6-33.3 10.3-14.3 10.6-21.7.8-41.9C184 125 162 89.8 147.2 75.1c-14.7-14.7-18-11.5-26.1-8.6 0 0-12 4.8-23.9 12.7-14.7 9.8-22.9 18-28.7 30.3-5.7 12.3-12.3 35.2 21.3 95 27.1 48.3 53.7 84.9 93.2 124.3l.1.1.1.1c39.5 39.5 76 66.1 124.3 93.2 59.8 33.6 82.7 27 95 21.3 12.3-5.7 20.5-13.9 30.3-28.7 7.9-11.9 12.7-23.9 12.7-23.9 2.9-8.1 6.2-11.4-8.6-26.1z"
+                      ></path></svg
+                    ><span class=""></span>تماس با بیمه سامان</span
+                  ></a
+                ><a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="#"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">آدرس :</span>ادرس شرکت</span
+                  ></a
+                ><a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="#"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">کد پستی :</span>165519650</span
+                  ></a
+                ><a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="tel:0123456789"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">تلفن :</span>0123456789</span
+                  ></a
+                >
+                <a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="mailto:bime@gmail.com"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">ایمیل:</span>bime@gmail.com</span
+                  ></a
+                >
+              </div>
+            </div>
+            <div
+              class="w-full flex flex-col gap-4 justify-start sm:col-span-2 md:col-span-1"
+            >
+              <h2 class="text-3xl">با ما در ارتباط باشید</h2>
+              <span class="text-[14px]"
+                >عضو خبرنامه ما شوید و 10% تخفیف دریافت کنید</span
+              >
+              <div
+                class="flex flex-col gap-1 bg-white p-2 rounded-lg shadow-2xl"
+              >
+                <form action="" class="flex gap-1">
+                  <input
+                    style="box-shadow: rgba(99, 99, 99, 0.288) 0px 2px 8px 0px"
+                    class="p-1 w-full outline-none text-black rounded-lg md:text-[12px] lg:text-[14px]"
+                    type="text"
+                    id="email-id"
+                    oninput="checker()"
+                    placeholder="ایمیل شما"
+                  />
+
+                  <button
+                    type="submit"
+                    disabled="true"
+                    id="btnSumbit"
+                    class="p-[10px_20px] bg-gray-300 text-black rounded-lg hover:bg-blue-100 transition-all"
+                  >
+                    ثبت
+                  </button>
+                </form>
+                <p id="error-msg" class="error-msg">ایمیل وارد شده صحیح نیست</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="my-6 border-gray-200 sm:mx-auto lg:my-8" />
+        <!-- صفحات مجازی -->
+        <div
+          class="flex items-center justify-between md:flex-row flex-col gap-4"
+        >
+          <div class="flex items-center justify-center gap-3 text-2xl">
+            <a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 448 512"
+                  class="hover:text-green-400 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                  ></path></svg></span></a
+            ><a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 496 512"
+                  class="hover:text-blue-500 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M248 8C111 8 0 119 0 256s111 248 248 248 248-111 248-248S385 8 248 8zm121.8 169.9l-40.7 191.8c-3 13.6-11.1 16.9-22.4 10.5l-62-45.7-29.9 28.8c-3.3 3.3-6.1 6.1-12.5 6.1l4.4-63.1 114.9-103.8c5-4.4-1.1-6.9-7.7-2.5l-142 89.4-61.2-19.1c-13.3-4.2-13.6-13.3 2.8-19.7l239.1-92.2c11.1-4 20.8 2.7 17.2 19.5z"
+                  ></path></svg></span></a
+            ><a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 448 512"
+                  class="hover:text-purple-500 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                  ></path></svg></span></a
+            ><a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 512 512"
+                  class="hover:text-blue-500 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"
+                  ></path></svg></span
+            ></a>
+          </div>
+          <!-- متن قانونی -->
+          <span class="lg:text-[16px] text-[14px] text-center"
+            >© کلیه حقوق مادی و معنوی محفوظ و متعلق به بیمه سامان می باشد.</span
+          >
+          <!-- نماد -->
+          <div class="flex items-center gap-3">
+            <img
+              class="lg:w-[100px] lg:h-[100px] w-[80px] h-[80px] bg-white rounded-2xl p-1"
+              src="assets/namad/76eb2c2e1a3c5161bd99a53d9690ca0b.png"
+              alt="نماد"
+            />
+            <img
+              class="lg:w-[100px] lg:h-[100px] w-[80px] h-[80px] bg-white rounded-2xl p-1"
+              src="assets/namad/logo.png"
+              alt="نماد"
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/jquery/jquery-3.7.1.js"></script>
+    <script src="./js/animation/aos.js"></script>
+    <script src="./js/sweetalert/sweetalert2.all.min.js"></script>
+    <script src="./js/globals.js"></script>
+    <script src="./js/city/city.js"></script>
+    <script src="./js/telematics.js"></script>
+  </body>
+</html>

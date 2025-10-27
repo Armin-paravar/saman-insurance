@@ -1,0 +1,753 @@
+:root {
+  --blue-select: #e3efff;
+  --outline: #a0c9ff;
+}
+[data-theme="dark"] {
+  --outline: #2c87ff;
+  --blue-select: #e3efff;
+}
+.input-focus:focus {
+  box-shadow: 0 0 0 2px var(--outline);
+  transition: box-shadow 0.1s linear;
+}
+.error-input {
+  border: 2px solid red !important;
+  box-shadow: none !important;
+}
+/*  */
+.datetime {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  margin-top: 9px;
+}
+.datetime input {
+  background: none;
+  outline: none;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  height: 100%;
+  padding-right: 40px;
+  right: 0;
+}
+.input-container {
+  color: var(--text-secondary);
+  padding: 11px;
+  width: 100%;
+  border: 1px solid var(--border-color);
+  position: relative;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.input-container:hover {
+  background-color: var(--hover);
+  color: var(--black-color);
+}
+
+input::placeholder {
+  color: var(--black-color);
+}
+/*  */
+.filters {
+  position: relative;
+  width: 100%;
+}
+
+.section-services .custom-select {
+  height: inherit;
+  padding: 0 20px;
+  line-height: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 27px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.select-club-services {
+  --max-scroll: 8;
+  --text: #191919;
+  --border: #687898;
+  --borderActive: #fff;
+  --background: #fff;
+  --arrow: #6c7486;
+  --arrowActive: #e4ecfa;
+  --listText: #191919;
+  --listBackground: #f5f9ff;
+  --listTextActive: #6c7486;
+  --listBorder: none;
+  --textFilled: #191919;
+  position: relative;
+}
+.select-club-services select {
+  display: none;
+}
+.select-club-services > span {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: block;
+  position: relative;
+  margin-top: 8px;
+  color: var(--black-color);
+  border: 1px solid var(--border-color);
+}
+.select-club-services > span:hover {
+  border: 1px solid var(--border-color);
+}
+.select-club-services > span:before,
+.select-club-services > span:after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 8px;
+  height: 2px;
+  border-radius: 1px;
+  top: 50%;
+  left: 10px;
+  background: var(--arrow);
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services > span:before {
+  margin-left: 4px;
+  transform: scale(0.96, 0.8) rotate(-50deg);
+}
+.select-club-services > span:after {
+  transform: scale(0.96, 0.8) rotate(50deg);
+}
+.select-club-services ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  position: absolute;
+  pointer-events: none;
+  max-height: calc(var(--max-scroll) * 42px);
+  top: 42px;
+  left: 0;
+  z-index: 1;
+  right: 0;
+  background: var(--bg-default);
+  border-radius: 6px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-transform-origin: 0 0;
+  transform-origin: 0 0;
+  -webkit-transition: opacity 0.2s ease, visibility 0.2s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32),
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  -webkit-transform: scale(0.8) translate(0, 4px);
+  transform: scale(0.8) translate(0, 4px);
+  border: 1px solid var(--listBorder);
+}
+.select-club-services ul li {
+  opacity: 0;
+  -webkit-transform: translate(6px, 0);
+  transform: translate(6px, 0);
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services ul li a {
+  cursor: pointer;
+  display: block;
+  padding: 10px 16px;
+  background-color: var(--bg-default);
+  color: var(--black-color);
+  text-decoration: none;
+  outline: none;
+  position: relative;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services ul li a:hover {
+  color: var(--listText);
+  background: var(--blue-select);
+}
+.select-club-services ul li.active a {
+  color: var(--listText);
+  background: var(--blue-select);
+}
+.select-club-services ul li.active a:before,
+.select-club-services ul li.active a:after {
+  --scale: 0.6;
+  content: "";
+  display: block;
+  width: 10px;
+  height: 2px;
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  opacity: 0;
+  background: var(--listText);
+  -webkit-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+.select-club-services ul li.active a:before {
+  -webkit-transform: rotate(45deg) scale(var(--scale));
+  transform: rotate(45deg) scale(var(--scale));
+}
+.select-club-services ul li.active a:after {
+  -webkit-transform: rotate(-45deg) scale(var(--scale));
+  transform: rotate(-45deg) scale(var(--scale));
+}
+.select-club-services ul li.active a:hover:before,
+.select-club-services ul li.active a:hover:after {
+  --scale: 0.9;
+  opacity: 1;
+}
+.select-club-services ul li:first-child a {
+  border-radius: 6px 6px 0 0;
+}
+.select-club-services ul li:last-child a {
+  border-radius: 0 0 6px 6px;
+}
+
+.select-club-services.open > span {
+  border: 1px solid var(--border-color);
+}
+
+.select-club-services.open > span:before {
+  transform: scale(0.96, 0.8) rotate(50deg);
+}
+.select-club-services.open > span:after {
+  transform: scale(0.96, 0.8) rotate(-50deg);
+}
+.select-club-services.open ul {
+  box-shadow: var(--shadow);
+  pointer-events: all;
+  opacity: 1;
+  visibility: visible;
+  -webkit-transform: scale(1) translate(0, 12px);
+  transform: scale(1) translate(0, 12px);
+  -webkit-transition: opacity 0.3s ease, visibility 0.3s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32),
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+}
+.select-club-services.open ul li {
+  opacity: 1;
+  -webkit-transform: translate(0, 0);
+  transform: translate(0, 0);
+}
+.select-club-services.open ul li:nth-child(1) {
+  -webkit-transition-delay: 80ms;
+  transition-delay: 80ms;
+}
+.select-club-services.open ul li:nth-child(2) {
+  -webkit-transition-delay: 160ms;
+  transition-delay: 160ms;
+}
+.select-club-services.open ul li:nth-child(3) {
+  -webkit-transition-delay: 240ms;
+  transition-delay: 240ms;
+}
+.select-club-services.open ul li:nth-child(4) {
+  -webkit-transition-delay: 320ms;
+  transition-delay: 320ms;
+}
+.select-club-services.open ul li:nth-child(5) {
+  -webkit-transition-delay: 400ms;
+  transition-delay: 400ms;
+}
+.select-club-services.open ul li:nth-child(6) {
+  -webkit-transition-delay: 480ms;
+  transition-delay: 480ms;
+}
+.select-club-services.open ul li:nth-child(7) {
+  -webkit-transition-delay: 560ms;
+  transition-delay: 560ms;
+}
+.select-club-services.open ul li:nth-child(8) {
+  -webkit-transition-delay: 640ms;
+  transition-delay: 640ms;
+}
+.select-club-services.open ul li:nth-child(9) {
+  -webkit-transition-delay: 720ms;
+  transition-delay: 720ms;
+}
+.select-club-services.open ul li:nth-child(10) {
+  -webkit-transition-delay: 800ms;
+  transition-delay: 800ms;
+}
+
+select {
+  --text: #3f4656;
+  --border: #2f3545;
+  --background: #151924;
+}
+select.select-club-services {
+  padding: 9px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--background);
+  line-height: 22px;
+  font-size: 16px;
+  font-family: inherit;
+  -webkit-appearance: none;
+}
+/*  */
+/*  */
+/*  */
+/*  */
+
+.select-club-services2 {
+  --max-scroll: 8;
+  --text: #191919;
+  --border: #687898;
+  --borderActive: #fff;
+  --background: #fff;
+  --arrow: #6c7486;
+  --arrowActive: #e4ecfa;
+  --listText: #191919;
+  --listBackground: #f5f9ff;
+  --listTextActive: #6c7486;
+  --listBorder: none;
+  --textFilled: #191919;
+  position: relative;
+}
+.select-club-services2 select {
+  display: none;
+}
+.select-club-services2 > span {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: block;
+  position: relative;
+  margin-top: 8px;
+  color: var(--black-color);
+  border: 1px solid var(--border-color);
+}
+.select-club-services2 > span:hover {
+  border: 1px solid var(--border-color);
+}
+.select-club-services2 > span:before,
+.select-club-services2 > span:after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 8px;
+  height: 2px;
+  border-radius: 1px;
+  top: 50%;
+  left: 10px;
+  background: var(--arrow);
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services2 > span:before {
+  margin-left: 4px;
+  transform: scale(0.96, 0.8) rotate(-50deg);
+}
+.select-club-services2 > span:after {
+  transform: scale(0.96, 0.8) rotate(50deg);
+}
+.select-club-services2 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  position: absolute;
+  pointer-events: none;
+  max-height: calc(var(--max-scroll) * 42px);
+  top: 42px;
+  left: 0;
+  z-index: 1;
+  right: 0;
+  background: var(--bg-default);
+  border-radius: 6px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-transform-origin: 0 0;
+  transform-origin: 0 0;
+  -webkit-transition: opacity 0.2s ease, visibility 0.2s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32),
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  -webkit-transform: scale(0.8) translate(0, 4px);
+  transform: scale(0.8) translate(0, 4px);
+  border: 1px solid var(--listBorder);
+}
+.select-club-services2 ul li {
+  opacity: 0;
+  -webkit-transform: translate(6px, 0);
+  transform: translate(6px, 0);
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services2 ul li a {
+  cursor: pointer;
+  display: block;
+  padding: 10px 16px;
+  background-color: var(--bg-default);
+  color: var(--black-color);
+  text-decoration: none;
+  outline: none;
+  position: relative;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services2 ul li a:hover {
+  color: var(--listText);
+  background: var(--blue-select);
+}
+.select-club-services2 ul li.active a {
+  color: var(--listText);
+  background: var(--blue-select);
+}
+.select-club-services2 ul li.active a:before,
+.select-club-services2 ul li.active a:after {
+  --scale: 0.6;
+  content: "";
+  display: block;
+  width: 10px;
+  height: 2px;
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  opacity: 0;
+  background: var(--listText);
+  -webkit-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+.select-club-services2 ul li.active a:before {
+  -webkit-transform: rotate(45deg) scale(var(--scale));
+  transform: rotate(45deg) scale(var(--scale));
+}
+.select-club-services2 ul li.active a:after {
+  -webkit-transform: rotate(-45deg) scale(var(--scale));
+  transform: rotate(-45deg) scale(var(--scale));
+}
+.select-club-services2 ul li.active a:hover:before,
+.select-club-services2 ul li.active a:hover:after {
+  --scale: 0.9;
+  opacity: 1;
+}
+.select-club-services2 ul li:first-child a {
+  border-radius: 6px 6px 0 0;
+}
+.select-club-services2 ul li:last-child a {
+  border-radius: 0 0 6px 6px;
+}
+
+.select-club-services2.open > span {
+  border: 1px solid var(--border-color);
+}
+
+.select-club-services2.open > span:before {
+  transform: scale(0.96, 0.8) rotate(50deg);
+}
+.select-club-services2.open > span:after {
+  transform: scale(0.96, 0.8) rotate(-50deg);
+}
+.select-club-services2.open ul {
+  box-shadow: var(--shadow);
+  pointer-events: all;
+  opacity: 1;
+  visibility: visible;
+  -webkit-transform: scale(1) translate(0, 12px);
+  transform: scale(1) translate(0, 12px);
+  -webkit-transition: opacity 0.3s ease, visibility 0.3s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32),
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+}
+.select-club-services2.open ul li {
+  opacity: 1;
+  -webkit-transform: translate(0, 0);
+  transform: translate(0, 0);
+}
+.select-club-services2.open ul li:nth-child(1) {
+  -webkit-transition-delay: 80ms;
+  transition-delay: 80ms;
+}
+.select-club-services2.open ul li:nth-child(2) {
+  -webkit-transition-delay: 160ms;
+  transition-delay: 160ms;
+}
+.select-club-services2.open ul li:nth-child(3) {
+  -webkit-transition-delay: 240ms;
+  transition-delay: 240ms;
+}
+.select-club-services2.open ul li:nth-child(4) {
+  -webkit-transition-delay: 320ms;
+  transition-delay: 320ms;
+}
+.select-club-services2.open ul li:nth-child(5) {
+  -webkit-transition-delay: 400ms;
+  transition-delay: 400ms;
+}
+.select-club-services2.open ul li:nth-child(6) {
+  -webkit-transition-delay: 480ms;
+  transition-delay: 480ms;
+}
+.select-club-services2.open ul li:nth-child(7) {
+  -webkit-transition-delay: 560ms;
+  transition-delay: 560ms;
+}
+.select-club-services2.open ul li:nth-child(8) {
+  -webkit-transition-delay: 640ms;
+  transition-delay: 640ms;
+}
+.select-club-services2.open ul li:nth-child(9) {
+  -webkit-transition-delay: 720ms;
+  transition-delay: 720ms;
+}
+.select-club-services2.open ul li:nth-child(10) {
+  -webkit-transition-delay: 800ms;
+  transition-delay: 800ms;
+}
+/*  */
+/*  */
+/*  */
+/*  */
+
+.select-club-services3 {
+  --max-scroll: 8;
+  --text: #191919;
+  --border: #687898;
+  --borderActive: #fff;
+  --background: #fff;
+  --arrow: #6c7486;
+  --arrowActive: #e4ecfa;
+  --listText: #191919;
+  --listBackground: #f5f9ff;
+  --listTextActive: #6c7486;
+  --listBorder: none;
+  --textFilled: #191919;
+  position: relative;
+}
+.select-club-services3 select {
+  display: none;
+}
+.select-club-services3 > span {
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: block;
+  position: relative;
+  margin-top: 8px;
+  color: var(--black-color);
+  border: 1px solid var(--border-color);
+}
+.select-club-services3 > span:hover {
+  border: 1px solid var(--border-color);
+}
+.select-club-services3 > span:before,
+.select-club-services3 > span:after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 8px;
+  height: 2px;
+  border-radius: 1px;
+  top: 50%;
+  left: 10px;
+  background: var(--arrow);
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services3 > span:before {
+  margin-left: 4px;
+  transform: scale(0.96, 0.8) rotate(-50deg);
+}
+.select-club-services3 > span:after {
+  transform: scale(0.96, 0.8) rotate(50deg);
+}
+.select-club-services3 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  position: absolute;
+  pointer-events: none;
+  max-height: calc(var(--max-scroll) * 42px);
+  top: 42px;
+  left: 0;
+  z-index: 1;
+  right: 0;
+  background: var(--bg-default);
+  border-radius: 6px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-transform-origin: 0 0;
+  transform-origin: 0 0;
+  -webkit-transition: opacity 0.2s ease, visibility 0.2s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.2s ease, visibility 0.2s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32),
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  -webkit-transform: scale(0.8) translate(0, 4px);
+  transform: scale(0.8) translate(0, 4px);
+  border: 1px solid var(--listBorder);
+}
+.select-club-services3 ul li {
+  opacity: 0;
+  -webkit-transform: translate(6px, 0);
+  transform: translate(6px, 0);
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services3 ul li a {
+  cursor: pointer;
+  display: block;
+  padding: 10px 16px;
+  background-color: var(--bg-default);
+  color: var(--black-color);
+  text-decoration: none;
+  outline: none;
+  position: relative;
+  -webkit-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.select-club-services3 ul li a:hover {
+  color: var(--listText);
+  background: var(--blue-select);
+}
+.select-club-services3 ul li.active a {
+  color: var(--listText);
+  background: var(--blue-select);
+}
+.select-club-services3 ul li.active a:before,
+.select-club-services3 ul li.active a:after {
+  --scale: 0.6;
+  content: "";
+  display: block;
+  width: 10px;
+  height: 2px;
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  opacity: 0;
+  background: var(--listText);
+  -webkit-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+.select-club-services3 ul li.active a:before {
+  -webkit-transform: rotate(45deg) scale(var(--scale));
+  transform: rotate(45deg) scale(var(--scale));
+}
+.select-club-services3 ul li.active a:after {
+  -webkit-transform: rotate(-45deg) scale(var(--scale));
+  transform: rotate(-45deg) scale(var(--scale));
+}
+.select-club-services3 ul li.active a:hover:before,
+.select-club-services3 ul li.active a:hover:after {
+  --scale: 0.9;
+  opacity: 1;
+}
+.select-club-services3 ul li:first-child a {
+  border-radius: 6px 6px 0 0;
+}
+.select-club-services3 ul li:last-child a {
+  border-radius: 0 0 6px 6px;
+}
+
+.select-club-services3.open > span {
+  border: 1px solid var(--border-color);
+}
+
+.select-club-services3.open > span:before {
+  transform: scale(0.96, 0.8) rotate(50deg);
+}
+.select-club-services3.open > span:after {
+  transform: scale(0.96, 0.8) rotate(-50deg);
+}
+.select-club-services3.open ul {
+  box-shadow: var(--shadow);
+  pointer-events: all;
+  opacity: 1;
+  visibility: visible;
+  -webkit-transform: scale(1) translate(0, 12px);
+  transform: scale(1) translate(0, 12px);
+  -webkit-transition: opacity 0.3s ease, visibility 0.3s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+  transition: opacity 0.3s ease, visibility 0.3s ease,
+    transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32),
+    -webkit-transform 0.3s cubic-bezier(0.4, 0.6, 0.5, 1.32);
+}
+.select-club-services3.open ul li {
+  opacity: 1;
+  -webkit-transform: translate(0, 0);
+  transform: translate(0, 0);
+}
+.select-club-services3.open ul li:nth-child(1) {
+  -webkit-transition-delay: 80ms;
+  transition-delay: 80ms;
+}
+.select-club-services3.open ul li:nth-child(2) {
+  -webkit-transition-delay: 160ms;
+  transition-delay: 160ms;
+}
+.select-club-services3.open ul li:nth-child(3) {
+  -webkit-transition-delay: 240ms;
+  transition-delay: 240ms;
+}
+.select-club-services3.open ul li:nth-child(4) {
+  -webkit-transition-delay: 320ms;
+  transition-delay: 320ms;
+}
+.select-club-services3.open ul li:nth-child(5) {
+  -webkit-transition-delay: 400ms;
+  transition-delay: 400ms;
+}
+.select-club-services3.open ul li:nth-child(6) {
+  -webkit-transition-delay: 480ms;
+  transition-delay: 480ms;
+}
+.select-club-services3.open ul li:nth-child(7) {
+  -webkit-transition-delay: 560ms;
+  transition-delay: 560ms;
+}
+.select-club-services3.open ul li:nth-child(8) {
+  -webkit-transition-delay: 640ms;
+  transition-delay: 640ms;
+}
+.select-club-services3.open ul li:nth-child(9) {
+  -webkit-transition-delay: 720ms;
+  transition-delay: 720ms;
+}
+.select-club-services3.open ul li:nth-child(10) {
+  -webkit-transition-delay: 800ms;
+  transition-delay: 800ms;
+}

@@ -1,0 +1,110 @@
+.bg {
+  width: 100%;
+  background: linear-gradient(rgba(255, 255, 255, 0.93), rgb(253, 253, 253)),
+    url(../../assets/image/banner/question-marks-background_78370-2896.avif);
+  background-size: cover;
+  background-repeat: repeat;
+  z-index: -1;
+  overflow: hidden;
+}
+.accordion {
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+  gap: 10px;
+}
+.accordion .accordion-item {
+  background-color: rgba(233, 233, 247, 0.452);
+  border-radius: 15px;
+}
+.accordion .accordion-item:last-child {
+  border: none;
+}
+.accordion .accordion-item button[aria-expanded="true"] {
+  background-color: #cfe2ffe3;
+  color: rgb(45, 45, 112);
+  transition: all 100ms linear;
+}
+.accordion-item:hover {
+  background-color: rgba(233, 233, 247, 0.568);
+}
+.accordion button {
+  position: relative;
+  border-radius: 15px 15px 0 0;
+  display: block;
+  text-align: right;
+  width: 100%;
+  padding: 1em 15px;
+  font-size: 1.15rem;
+  font-weight: 400;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+.accordion button:hover {
+  cursor: pointer;
+}
+
+.accordion button:hover::after,
+.accordion button:focus::after {
+  cursor: pointer;
+}
+.accordion-title {
+  font-size: 16px;
+}
+.accordion button .icon {
+  display: inline-block;
+  position: absolute;
+  top: 35%;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 22px;
+}
+
+.accordion button .icon::before {
+  display: block;
+  position: absolute;
+  content: "\f107";
+  top: 0px;
+  left: 8px;
+  font-size: 14px;
+  transition: 200ms transform linear;
+  font-family: FontAwesome;
+}
+
+.accordion button[aria-expanded="true"] .icon::before {
+  transform: rotate(180deg);
+}
+
+.accordion .accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 100ms;
+  padding: 0 15px;
+  transition-delay: 0ms;
+}
+.accordion button[aria-expanded="true"] + .accordion-content {
+  max-height: 500px;
+  transition-delay: 0ms;
+  transition: all 500ms linear;
+}
+.accordion .accordion-content p {
+  font-size: 16px;
+  font-weight: 300;
+  color: black;
+  margin: 1em 0;
+  line-height: 30px;
+  text-align: justify;
+}
+
+@media (max-width: 550px) {
+  .accordion-title {
+    font-size: 13px;
+  }
+
+  .accordion .accordion-content p {
+    font-size: 14px;
+  }
+}

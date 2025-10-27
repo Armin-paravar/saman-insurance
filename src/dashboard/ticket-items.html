@@ -1,0 +1,863 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>داشبورد</title>
+    <link rel="icon" href="../assets/image/logo/favicon.ico" />
+    <link rel="stylesheet" href="../output.css" data-precedence="next" />
+    <link rel="stylesheet" href="../css/globals.css" />
+    <link href="../css/animation/aos.css" rel="stylesheet" />
+    <link href="../css/sweetalert/sweetalert2.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../../FontAwesome.Pro.6.6.0/css/all.css" />
+    <link rel="stylesheet" href="./css/ticket-items.css" />
+    <link rel="stylesheet" href="./css/globals/globals.css" />
+    <link rel="stylesheet" href="./css/photoswip/photoswipe.min.css" />
+  </head>
+  <body>
+    <!-- loader -->
+    <div class="back-loading">
+      <div class="pl">
+        <div class="pl__bars">
+          <div class="pl__bar">
+            <div class="pl__bar-s"></div>
+            <div class="pl__bar-t"></div>
+            <div class="pl__bar-l"></div>
+            <div class="pl__bar-r"></div>
+          </div>
+          <div class="pl__bar">
+            <div class="pl__bar-s"></div>
+            <div class="pl__bar-t"></div>
+            <div class="pl__bar-l"></div>
+            <div class="pl__bar-r"></div>
+          </div>
+          <div class="pl__bar">
+            <div class="pl__bar-s"></div>
+            <div class="pl__bar-t"></div>
+            <div class="pl__bar-l"></div>
+            <div class="pl__bar-r"></div>
+          </div>
+          <div class="pl__bar">
+            <div class="pl__bar-s"></div>
+            <div class="pl__bar-t"></div>
+            <div class="pl__bar-l"></div>
+            <div class="pl__bar-r"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- داشبورد -->
+    <div class="dashboard">
+      <!-- ساید بار -->
+      <div>
+        <nav class="sidebar" id="sidebar">
+          <div class="sidebar-header">
+            <a
+              href="../index.html"
+              class="items-center bg-white justify-center -translate-y-2 flex p-2 rounded-lg"
+              ><img
+                src="../assets/image/logo/main.webp"
+                alt="Logo"
+                class="logo"
+              />
+            </a>
+
+            <div>
+              <label class="switch">
+                <input type="checkbox" id="input-darkmode" />
+                <div class="switch__button"></div>
+                <div class="switch__background"></div>
+              </label>
+            </div>
+          </div>
+          <div class="accordion">
+            <a href="./dashboard.html" class="nav-link">
+              <div class="w-8 h-6 flex items-center justify-center">
+                <i class="fa-light fa-house-user text-2xl"></i>
+              </div>
+              <span>صفحه نخست</span>
+            </a>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <div class="accordion-title">
+                  <div class="w-8 h-6 flex items-center justify-center">
+                    <i class="icon-saman-coin text-[#ffd035] text-3xl"></i>
+                  </div>
+                  <span>سامان کوین</span>
+                </div>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="flex flex-col text-justify gap-4 pb-4 text-gray-700 py-3 text-sm sm:text-[16px]"
+                >
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./saman-coin.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      جوایز سامان کوین</a
+                    >
+                  </li>
+
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./faqSamanCoin.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      سوالات متداول</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./history-of-score.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      تاریخچه‌ی امتیازات</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <div class="accordion-title">
+                  <div class="w-8 h-6 flex items-center justify-center">
+                    <i class="fa-light fa-stairs text-2xl"></i>
+                  </div>
+                  <span>گام ها</span>
+                </div>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="flex flex-col text-justify gap-4 pb-4 text-gray-700 py-3 text-sm sm:text-[16px]"
+                >
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./roadmap.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      مسیر کاری</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <div class="accordion-title">
+                  <div class="w-8 h-6 flex items-center justify-center">
+                    <i class="fa-light fa-headset text-2xl"></i>
+                  </div>
+                  <span>پشتیبانی</span>
+                </div>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="flex flex-col text-justify gap-4 pb-4 text-gray-700 py-3 text-sm sm:text-[16px]"
+                >
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./ticket.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      ارسال تیکت</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <a
+              href="./reminder.html"
+              class="nav-link text-color-gray text-color-black-hover"
+            >
+              <div class="w-8 h-6 flex items-center justify-center">
+                <i class="fa-light fa-calendar text-2xl"></i>
+              </div>
+              <span>یادآورها</span>
+            </a>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <div class="accordion-title">
+                  <div class="w-8 h-6 flex items-center justify-center">
+                    <i class="fa-light fa-coin-vertical text-2xl"></i>
+                  </div>
+                  <span>سامان کوین</span>
+                </div>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="flex flex-col text-justify gap-4 pb-4 text-gray-700 py-3 text-sm sm:text-[16px]"
+                >
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./aboutUs.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <div class="accordion-title">
+                  <div class="w-8 h-6 flex items-center justify-center">
+                    <i class="fa-light fa-coin-vertical text-2xl"></i>
+                  </div>
+                  <span>سامان کوین</span>
+                </div>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="flex flex-col text-justify gap-4 pb-4 text-gray-700 py-3 text-sm sm:text-[16px]"
+                >
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./aboutUs.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <div class="accordion-title">
+                  <div class="w-8 h-6 flex items-center justify-center">
+                    <i class="fa-light fa-coin-vertical text-2xl"></i>
+                  </div>
+                  <span>سامان کوین</span>
+                </div>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="flex flex-col text-justify gap-4 pb-4 text-gray-700 py-3 text-sm sm:text-[16px]"
+                >
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./aboutUs.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <div class="accordion-title">
+                  <div class="w-8 h-6 flex items-center justify-center">
+                    <i class="fa-light fa-house-user text-2xl"></i>
+                  </div>
+                  <span>صفحه نخست</span>
+                </div>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="flex flex-col text-justify gap-4 pb-4 text-gray-700 py-3 text-sm sm:text-[16px]"
+                >
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="./aboutUs.html"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="hover:pr-1 transition-all flex items-center"
+                      href="#"
+                    >
+                      <span
+                        class="w-3 bg-gray-300 h-[1px] ml-4 mr-[5px]"
+                      ></span>
+                      لورم 1</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="absolute bottom-0 left-1/2 w-[90%] translate-x-[-50%]">
+            <hr />
+            <a
+              href="#"
+              class="saman-coin flex items-center bg-[#ffd0352d] cursor-pointer rounded-lg py-4 my-2 justify-between px-3"
+            >
+              <div class="flex items-center justify-center gap-3">
+                <i class="icon-saman-coin text-[#ffd035] text-5xl"></i>
+
+                <div class="flex flex-col gap-2">
+                  <h3 class="font-semibold">سامان کوین</h3>
+                  <div class="flex gap-[6px] items-center justify-center">
+                    <span class="text-sm">موجودی شما</span> <span>|</span>
+                    <span class="text-sm">10230</span>
+                  </div>
+                </div>
+              </div>
+              <span>
+                <i class="fa-light fa-chevron-left ml-1"></i>
+              </span>
+            </a>
+          </div>
+        </nav>
+        <span class="close-bg hidden" id="close-bg"></span>
+      </div>
+      <main class="main-content">
+        <!-- هدر -->
+        <header>
+          <div class="user-info">
+            <div
+              id="userInfoDropdown"
+              class="flex gap-2 items-center justify-center"
+            >
+              <img
+                src="../assets/image/user-icon/icon-128x128.png"
+                alt="User Avatar"
+                class="avatar"
+              />
+
+              <div class="user-icon">
+                <span>اسم کاربر</span>
+                <i class="fas fa-chevron-down text-sm"></i>
+              </div>
+            </div>
+            <div class="menu">
+              <ul>
+                <li>
+                  <a href="#"
+                    ><i class="fa-regular fa-user text-lg"></i>&nbsp;تغییر عکس
+                    پروفایل</a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><i class="fa-regular fa-key text-lg"></i>&nbsp;تغییر رمز
+                    عبور</a
+                  >
+                </li>
+
+                <li>
+                  <a href="#"
+                    ><i
+                      class="fa-solid fa-arrow-right-from-bracket text-lg"
+                    ></i>
+                    &nbsp;خارج شدن</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+          <!--  -->
+          <div class="social flex gap-2 items-center justify-center">
+            <div class="notification-icon" id="notif-icon">
+              <i class="fa-light fa-bell"></i>
+              <!-- تعداد پیام -->
+              <span class="notif-number" id="notif-number">6</span>
+            </div>
+            <a href="./ticket.html" class="support">
+              <div><i class="fa-light fa-headset"></i></div>
+            </a>
+            <div class="openbtn">
+              <div class="openbtn-area">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </header>
+        <!--  -->
+        <div
+          class="w-full h-auto flex items-center justify-center bg-back shadow rounded-t-[60px] xl:rounded-xl"
+        >
+          <section class="bg-default">
+            <div class="flex w-full items-center justify-between">
+              <h1 class="title !m-0">کد تیکت:<span class=""> #123456</span></h1>
+              <div class="flex items-center gap-2">
+                <a
+                  href="./ticket.html"
+                  class="flex items-center justify-center gap-1 font-medium text-white px-3 py-2 rounded-lg text-[15px] bg-blue-500 hover:scale-105 transition-all"
+                >
+                  <span>بازگشت</span>
+                  <i
+                    class="fa-regular fa-arrow-left mb-[1px] mr-[2px]"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- مشخصات -->
+            <div
+              class="py-8 text-color-black grid md:grid-cols-3 grid-cols-1 md:gap-0 gap-5"
+            >
+              <div class="flex gap-1">
+                <span class="font-medium">عنوان:</span>
+                <p>خرید بیمه</p>
+              </div>
+              <!-- <div class="flex gap-1">
+                <span>اخرین وضعیت:</span>
+                <p class="answer">پاسخ کارشناس</p>
+              </div> -->
+              <div class="flex gap-1 items-center md:justify-center">
+                <span class="font-medium">اخرین وضعیت:</span>
+                <p class="answer">پاسخ کارشناس</p>
+              </div>
+              <div class="flex gap-1 items-center md:justify-end">
+                <span class="font-medium">زمان ارسال:</span>
+                <span class="text-color-gray">1403/11/12 </span>
+              </div>
+            </div>
+            <!-- پرسش و پاسخ -->
+            <div class="relative shadow-in w-full rounded-lg">
+              <button
+                id="makeSure"
+                class="flex absolute left-3 top-2 z-10 items-center justify-center gap-1 font-medium p-2 rounded-lg text-[15px] bg-red-100 text-red-500 hover:scale-105 transition-all"
+              >
+                <i class="fa-solid fa-power-off"></i> <span>بستن تیکت</span>
+              </button>
+              <div
+                id="text-container"
+                class="scroll sm:px-5 sm:pt-6 pt-14 px-3"
+              >
+                <div class="img-send">
+                  <div class="pswp-gallery" id="my-gallery">
+                    <a
+                      href="./assets/screenshot/Screenshot Capture - 2024-12-04 - 14-00-13.png"
+                      data-pswp-width="900px"
+                      data-pswp-height="500px"
+                      target="_blank"
+                    >
+                      <img
+                        src="./assets/screenshot/Screenshot Capture - 2024-12-04 - 14-00-13.png"
+                        alt=""
+                      />
+                    </a>
+                  </div>
+                </div>
+                <div class="user-message">
+                  <div class="text">
+                    <p>
+                      لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ،
+                      و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه
+                      روزنامه و مجله در ستون و سطرآنچنان که
+                    </p>
+                  </div>
+                  <div
+                    class="text-color-gray flex gap-1 items-center text-[15px] sm:text-base"
+                  >
+                    <i class="fa-light fa-clock text-sm mb-[2px]"></i>
+                    <span> 1403/5/25</span> - <span>20:47 </span>
+                  </div>
+                </div>
+                <!--  -->
+                <div class="support-message">
+                  <div class="flex items-end flex-col gap-2">
+                    <div class="text">
+                      <h3 class="mb-2">با سلام</h3>
+                      <p>
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت
+                        چاپ، و با استفاده از طراحان گرافیک است،
+                      </p>
+                    </div>
+
+                    <div
+                      class="text-color-gray flex gap-1 items-center text-[15px] sm:text-base"
+                    >
+                      <i class="fa-light fa-clock text-sm mb-[2px]"></i>
+                      <span> 1403/5/25</span> - <span>20:47 </span>
+                    </div>
+                  </div>
+                  <div class="icon-support">
+                    <img
+                      src="../assets/image/logo/main.webp"
+                      alt="support-icon"
+                    />
+                  </div>
+                </div>
+              </div>
+              <!-- ارسال پیام -->
+              <!-- 👇 برای پنهان کردن چت بعد از بستن تیکت hidden-chat کلاس  -->
+
+              <form action="#void" class="chat-input">
+                <textarea
+                  type="text"
+                  class="autoExpand"
+                  data-min-rows="1"
+                  rows="1"
+                  id="message-input"
+                  placeholder="ارسال پیام"
+                ></textarea>
+
+                <label class="button-wrapper" for="upload">
+                  <span class="label">
+                    <i class="fa-solid fa-paperclip"></i>
+                  </span>
+                  <input
+                    type="file"
+                    name="upload"
+                    id="upload"
+                    accept="image/*"
+                    class="upload-box"
+                  />
+                </label>
+
+                <button id="send-button">
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <!-- اعلان ها -->
+    <div class="notification" id="notification">
+      <div class="items text-color-black">
+        <div class="header">
+          <span
+            class="font-medium text-[17px] flex items-center justify-center gap-2"
+          >
+            <i class="fa-light fa-bell text-xl mb-1"></i> اعلان ها
+          </span>
+          <span class="text-2xl cursor-pointer" id="close-notif"
+            ><i class="fa-light fa-xmark"></i
+          ></span>
+        </div>
+        <hr />
+        <!-- اعلان -->
+        <div class="scroll-notif">
+          <a href="#" class="notif">
+            <div class="flex items-center gap-3 justify-center">
+              <span
+                class="mt-1 flex items-center justify-center p-[14px] rounded-full text-xl bg-blue-500 bg-opacity-10 text-blue-500"
+              >
+                <i class="fa-light fa-bullhorn"></i>
+              </span>
+              <div class="flex flex-col gap-1">
+                <p>لورم ایپسوم متن ساختگی</p>
+                <p class="text-color-gray">لورم ایپسوم متن ساختگی با تولید</p>
+              </div>
+            </div>
+            <!--  -->
+            <div class="flex items-center justify-center">
+              <span class="text-nowrap text-color-gray pl-1">4 روز پیش</span>
+              <span
+                class="text-lg absolute top-0 left-0 p-3 cursor-pointer"
+                id="notif-option-click"
+                ><i class="fa-light fa-ellipsis-vertical"></i>
+                <div class="notif-option" id="notif-option">
+                  <ul>
+                    <li>
+                      <button>
+                        <i class="fa-light fa-trash text-lg"></i>حذف پیام
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </span>
+            </div>
+          </a>
+          <a href="#" class="notif">
+            <div class="flex items-center gap-3 justify-center">
+              <span
+                class="mt-1 flex items-center justify-center p-[14px] rounded-full text-xl bg-blue-500 bg-opacity-10 text-blue-500"
+              >
+                <i class="fa-light fa-bullhorn"></i>
+              </span>
+              <div class="flex flex-col gap-1">
+                <p>لورم ایپسوم متن ساختگی</p>
+                <p class="text-color-gray">لورم ایپسوم متن ساختگی با تولید</p>
+              </div>
+            </div>
+            <!--  -->
+            <div class="flex items-center justify-center">
+              <span class="text-nowrap text-color-gray pl-1">4 روز پیش</span>
+              <span
+                class="text-lg absolute top-0 left-0 p-3 cursor-pointer"
+                id="notif-option-click"
+                ><i class="fa-light fa-ellipsis-vertical"></i>
+                <div class="notif-option" id="notif-option">
+                  <ul>
+                    <li>
+                      <button>
+                        <i class="fa-light fa-trash text-lg"></i>حذف پیام
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </span>
+            </div>
+          </a>
+          <a href="#" class="notif">
+            <div class="flex items-center gap-3 justify-center">
+              <span
+                class="mt-1 flex items-center justify-center p-[14px] rounded-full text-xl bg-blue-500 bg-opacity-10 text-blue-500"
+              >
+                <i class="fa-light fa-bullhorn"></i>
+              </span>
+              <div class="flex flex-col gap-1">
+                <p>لورم ایپسوم متن ساختگی</p>
+                <p class="text-color-gray">لورم ایپسوم متن ساختگی با تولید</p>
+              </div>
+            </div>
+            <!--  -->
+            <div class="flex items-center justify-center">
+              <span class="text-nowrap text-color-gray pl-1">4 روز پیش</span>
+              <span
+                class="text-lg absolute top-0 left-0 p-3 cursor-pointer"
+                id="notif-option-click"
+                ><i class="fa-light fa-ellipsis-vertical"></i>
+                <div class="notif-option" id="notif-option">
+                  <ul>
+                    <li>
+                      <button>
+                        <i class="fa-light fa-trash text-lg"></i>حذف پیام
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </span>
+            </div>
+          </a>
+          <a href="#" class="notif">
+            <div class="flex items-center gap-3 justify-center">
+              <span
+                class="mt-1 flex items-center justify-center p-[14px] rounded-full text-xl bg-blue-500 bg-opacity-10 text-blue-500"
+              >
+                <i class="fa-light fa-bullhorn"></i>
+              </span>
+              <div class="flex flex-col gap-1">
+                <p>لورم ایپسوم متن ساختگی</p>
+                <p class="text-color-gray">لورم ایپسوم متن ساختگی با تولید</p>
+              </div>
+            </div>
+            <!--  -->
+            <div class="flex items-center justify-center">
+              <span class="text-nowrap text-color-gray pl-1">4 روز پیش</span>
+              <span
+                class="text-lg absolute top-0 left-0 p-3 cursor-pointer"
+                id="notif-option-click"
+                ><i class="fa-light fa-ellipsis-vertical"></i>
+                <div class="notif-option" id="notif-option">
+                  <ul>
+                    <li>
+                      <button>
+                        <i class="fa-light fa-trash text-lg"></i>حذف پیام
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </span>
+            </div>
+          </a>
+          <a href="#" class="notif">
+            <div class="flex items-center gap-3 justify-center">
+              <span
+                class="mt-1 flex items-center justify-center p-[14px] rounded-full text-xl bg-blue-500 bg-opacity-10 text-blue-500"
+              >
+                <i class="fa-light fa-bullhorn"></i>
+              </span>
+              <div class="flex flex-col gap-1">
+                <p>لورم ایپسوم متن ساختگی</p>
+                <p class="text-color-gray">لورم ایپسوم متن ساختگی با تولید</p>
+              </div>
+            </div>
+            <!--  -->
+            <div class="flex items-center justify-center">
+              <span class="text-nowrap text-color-gray pl-1">4 روز پیش</span>
+              <span
+                class="text-lg absolute top-0 left-0 p-3 cursor-pointer"
+                id="notif-option-click"
+                ><i class="fa-light fa-ellipsis-vertical"></i>
+                <div class="notif-option" id="notif-option">
+                  <ul>
+                    <li>
+                      <button>
+                        <i class="fa-light fa-trash text-lg"></i>حذف پیام
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </span>
+            </div>
+          </a>
+          <a href="#" class="notif">
+            <div class="flex items-center gap-3 justify-center">
+              <span
+                class="mt-1 flex items-center justify-center p-[14px] rounded-full text-xl bg-blue-500 bg-opacity-10 text-blue-500"
+              >
+                <i class="fa-light fa-bullhorn"></i>
+              </span>
+              <div class="flex flex-col gap-1">
+                <p>لورم ایپسوم متن ساختگی</p>
+                <p class="text-color-gray">لورم ایپسوم متن ساختگی با تولید</p>
+              </div>
+            </div>
+            <!--  -->
+            <div class="flex items-center justify-center">
+              <span class="text-nowrap text-color-gray pl-1">4 روز پیش</span>
+              <span
+                class="text-lg absolute top-0 left-0 p-3 cursor-pointer"
+                id="notif-option-click"
+                ><i class="fa-light fa-ellipsis-vertical"></i>
+                <div class="notif-option" id="notif-option">
+                  <ul>
+                    <li>
+                      <button>
+                        <i class="fa-light fa-trash text-lg"></i>حذف پیام
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <footer>
+      کلیه حقوق مادی و معنوی این وبسایت متعلق به
+      <span>سازمان فروش بیمه سامان</span> می باشد و هرگونه کپی برداری پیگرد
+      قانونی دارد
+    </footer>
+
+    <!-- برای کتابخانه باز کردن عکس  -->
+    <script type="module">
+      import PhotoSwipeLightbox from "./js/photoswipe/photoswipe-lightbox.esm.js";
+
+      const lightbox = new PhotoSwipeLightbox({
+        gallery: "#my-gallery",
+        children: "a",
+        pswpModule: () => import("./js/photoswipe/photoswipe.esm.js"),
+      });
+
+      lightbox.init();
+    </script>
+    <script src="./js/chart/apexcharts.js"></script>
+    <script src="../js/jquery/jquery-3.7.1.js"></script>
+    <script src="../../FontAwesome.Pro.6.6.0/js/all.js"></script>
+    <script src="../js/animation/aos.js"></script>
+    <script src="../js/sweetalert/sweetalert2.all.min.js"></script>
+    <script src="./js/ticket-items.js"></script>
+    <script src="./js/globals/globals.js"></script>
+  </body>
+</html>

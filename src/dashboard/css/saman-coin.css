@@ -1,0 +1,239 @@
+.scroll::-webkit-scrollbar {
+  height: 2px;
+  width: 4px;
+}
+.scroll::-webkit-scrollbar-track {
+  border-radius: 5px;
+  background-color: var(--background-color);
+}
+:root {
+  --linear: #1381ff;
+}
+
+/* #3C3C3C */
+[data-theme="dark"] {
+  --linear: #026ce6;
+}
+
+.bg-default {
+  background: url(../assets/icon/header-confetti-bg.svg) no-repeat;
+  background-size: contain;
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  max-width: fit-content;
+  position: relative;
+}
+/* CARD */
+.cardWrap {
+  width: 100%;
+  display: flex;
+  height: auto;
+  flex-direction: row-reverse;
+}
+.card {
+  background: linear-gradient(
+    to bottom,
+    #189ff3 0%,
+    #189ff3 20%,
+    var(--bg-items) 20%,
+    var(--bg-items) 100%
+  );
+  position: relative;
+}
+.cardLeft {
+  border-top-right-radius: 12px;
+  padding: 4em 1em 1em 0.7em;
+  width: 65%;
+  border-bottom-right-radius: 12px;
+}
+.cardLeft img {
+  width: 140px;
+  height: 50px;
+}
+.cardRight {
+  border-right: 0.18em dashed #fff;
+  padding: 3.9em 0em 1em 0em;
+  width: 35%;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+.cardRight:before,
+.cardRight:after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 0.9em;
+  height: 0.9em;
+  background: var(--bg-default);
+  border-radius: 50%;
+  left: 100%;
+  transform: translateX(-6px);
+  z-index: 1;
+}
+.cardRight:before {
+  top: -0.4em;
+}
+.cardRight:after {
+  bottom: -0.4em;
+}
+@media (max-width: 400px) {
+  .cardLeft {
+    width: 63%;
+  }
+  .cardRight {
+    width: 37%;
+  }
+}
+.btn-discount {
+  padding: 15px;
+  border: 1px solid #0d92f4;
+  position: relative;
+  overflow: hidden;
+  background-color: transparent;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 16px;
+  transition: 0.3s all;
+  color: #ffff;
+  z-index: 1;
+  background: #0091f8;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.btn-discount::before {
+  content: "";
+  width: 0;
+  height: 300%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: #0083db;
+  transition: 0.5s ease;
+  display: block;
+  z-index: -1;
+}
+
+.btn-discount:hover::before {
+  width: 105%;
+  height: 500px;
+}
+
+.linear {
+  background: rgb(220, 220, 255);
+  background: linear-gradient(to right, #67a9ff 2%, var(--linear) 98%);
+  color: #ffffff;
+}
+
+/* pagintion */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin: 30px auto 0px auto;
+  background-color: var(--bg-items);
+  padding: 10px 15px;
+  border-radius: 50px;
+  width: fit-content;
+}
+
+.btn {
+  background-color: #1985ff;
+  color: #ffffff;
+  height: 38px;
+  width: 38px;
+  border-radius: 100px;
+  transition: 0.1s all;
+  cursor: pointer;
+}
+
+.btn:hover .btn-icon {
+  stroke: #fff;
+}
+.page-link {
+  transition: 0.1s all;
+  color: var(--black-color);
+}
+.page-link:link,
+.page-link:visited {
+  text-decoration: none;
+  font-size: 18px;
+  height: 38px;
+  width: 38px;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-link:hover,
+.page-link:active,
+.page-link.page-link--current {
+  background-color: #1985ff;
+  color: #fff;
+}
+.page-link.active {
+  background-color: #1985ff;
+  color: #fff;
+}
+.dots {
+  color: #868e96;
+}
+
+@media (max-width: 400px) {
+  .pagination {
+    margin: 30px auto 10px auto;
+  }
+  .btn {
+    height: 34px;
+    width: 34px;
+  }
+  .page-link:nth-child(4) {
+    display: none;
+  }
+  .page-link:link,
+  .page-link:visited {
+    height: 34px;
+    width: 34px;
+  }
+}
+
+/* dropdown */
+/* menu (the right one) */
+
+.categoryMenu {
+  /* position: relative;
+  top: calc(100% + 24px);
+  right: -40px; */
+  transform: translate(0, 10px);
+  background: var(--surface-color);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 200ms;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 0;
+  z-index: 99;
+}
+
+.categoryMenu.show {
+  margin-top: 20px;
+  padding: 20px;
+  transform: translate(0, 0px);
+  opacity: 1;
+  overflow: visible;
+  display: flex;
+  max-height: none;
+  border-radius: 9px;
+  z-index: 99;
+  visibility: visible;
+}

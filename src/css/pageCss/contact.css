@@ -1,0 +1,12 @@
+body {
+  background: none;
+}
+i {
+  font-size: 20px;
+}
+
+/* input and form */
+.input-focus:focus {
+  box-shadow: 0 0 0 2px rgba(66, 153, 225, 0.5);
+  transition: box-shadow 0.1s linear;
+}

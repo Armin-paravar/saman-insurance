@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>بیمه نامه طرح سنوات سامان</title>
+    <link rel="icon" href="./assets/image/logo/favicon.ico" />
+    <link rel="stylesheet" href="./output.css" data-precedence="next" />
+    <link rel="stylesheet" href="./css/globals.css" />
+    <link
+      rel="stylesheet"
+      href="./css/pageCss/sanavat-insurance.css"
+      data-precedence="next"
+    />
+    <link href="./css/sweetalert/sweetalert2.min.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="../fontawesome-free-6.6.0-web/css/all.min.css"
+    />
+    <link href="./css/animation/aos.css" rel="stylesheet" />
+  </head>
+  <body style="overflow: hidden">
+    <div
+      id="loading"
+      class="bg-white w-full h-screen fixed top-0 left-0 flex items-center justify-center z-[999]"
+    >
+      <div class="loader"></div>
+    </div>
+    <!-- هدر  -->
+    <header class="z-[998] sticky top-0 w-full">
+      <nav class="shadow-slate-200 shadow-sm z-[900] bg-white">
+        <div class="flex justify-between xl:px-6 p-4 items-center py-6 m-auto">
+          <div class="flex items-center">
+            <section class="flex items-center gap-4">
+              <svg
+                stroke="currentColor"
+                fill="none"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                id="nav-toggle"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="text-3xl cursor-pointer"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+              <span class="text-3xl cursor-pointer hidden" id="close-svg">
+                <img src="./assets/icon/close-svgrepo-com.svg" alt="svg" />
+              </span>
+              <a
+                class="flex xl:ml-4 ml-0 rounded-lg items-center w-fit gap-2"
+                href="./index.html"
+              >
+                <img
+                  alt="لگو بیمه سامان"
+                  loading="lazy"
+                  width="40"
+                  height="40"
+                  decoding="async"
+                  data-nimg="1"
+                  style="color: transparent"
+                  src="./assets/image/logo/main.webp"
+                />
+                <h1
+                  id="logo-text"
+                  class="flex items-center justify-center xl:text-[50px] text-[47px] h-[60px] text-[#14317a]"
+                >
+                  سازمان فروش بیمه سامان
+                </h1>
+              </a>
+              <div id="nav-menu" class="nav__menu">
+                <div class="flex flex-col">
+                  <ul class="list-none xl:gap-8 gap-5 transition-all flex">
+                    <!--=============== DROPDOWN 1 ===============-->
+                    <li class="dropdown__item">
+                      <div
+                        href="#"
+                        class="flex items-center gap-1"
+                        id="dropdown__item"
+                      >
+                        محصولات
+                        <img
+                          src="./assets/icon/arrow-down-339.svg"
+                          alt="arrow-svg"
+                          id="arrow-1"
+                        />
+                      </div>
+                      <ul class="dropdown__menu" id="dropdown__menu">
+                        <li>
+                          <a href="#" class="dropdown__link"> ایتم 1 </a>
+                        </li>
+
+                        <li>
+                          <a href="#" class="dropdown__link"> ایتم 2 </a>
+                        </li>
+
+                        <!--=============== DROPDOWN SUBMENU ===============-->
+                        <li class="dropdown__subitem">
+                          <div class="dropdown__link" id="dropdown__subitem">
+                            ایتم 3
+                            <img
+                              src="./assets/icon/arrow-down-339.svg"
+                              alt="arrow-svg"
+                              id="arrow-2"
+                            />
+                          </div>
+
+                          <ul class="dropdown__submenu" id="dropdown__submenu">
+                            <li>
+                              <a href="#" class="dropdown__sublink"> ایتم 4 </a>
+                            </li>
+
+                            <li>
+                              <a href="#" class="dropdown__sublink"> ایتم 5 </a>
+                            </li>
+
+                            <li>
+                              <a href="#" class="dropdown__sublink"> ایتم 6 </a>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >شعب و نمایندگان</a
+                      >
+                    </li>
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >خدمات الکترونیکی</a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        class="gap-1 items-center justify-center"
+                        href="./ContactUs.html"
+                        >ارتباط با ما</a
+                      >
+                    </li>
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >اخبار</a
+                      >
+                    </li>
+
+                    <li>
+                      <a class="gap-1 items-center justify-center" href="#"
+                        >باشگاه مشتریان</a
+                      >
+                    </li>
+                    <li class="login">
+                      <a
+                        class="transition-all flex hover:bg-blue-600 hover:bg-opacity-15 items-center justify-center gap-1 p-2 text-[15px] text-blue-800 border-blue-800 border rounded-full"
+                        href="./login.html"
+                        >ورود / ثبت نام<svg
+                          stroke="currentColor"
+                          fill="currentColor"
+                          stroke-width="0"
+                          viewBox="0 0 24 24"
+                          class="text-lg"
+                          height="1em"
+                          width="1em"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <g id="Login">
+                            <g>
+                              <path
+                                d="M20.944,18.432a2.577,2.577,0,0,1-2.729,2.5c-2.153.012-4.307,0-6.46,0a.5.5,0,0,1,0-1c2.2,0,4.4.032,6.6,0,1.107-.016,1.589-.848,1.589-1.838V5.63a1.545,1.545,0,0,0-.969-1.471,3.027,3.027,0,0,0-1.061-.095H11.755a.5.5,0,0,1,0-1c2.225,0,4.465-.085,6.688,0a2.566,2.566,0,0,1,2.5,2.67Z"
+                              ></path>
+                              <path
+                                d="M15.794,12.354a.459.459,0,0,0,.138-.312A.3.3,0,0,0,15.938,12a.29.29,0,0,0-.006-.041.455.455,0,0,0-.138-.313L12.125,7.978a.5.5,0,0,0-.707.707L14.234,11.5H3.492a.5.5,0,0,0,0,1H14.234l-2.816,2.815a.5.5,0,0,0,.707.707Z"
+                              ></path>
+                            </g>
+                          </g>
+                        </svg>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <span id="close-navbar" class="hidden"></span>
+              </div>
+            </section>
+          </div>
+
+          <section class="login-lg items-center justify-center hidden">
+            <a
+              class="transition-all hover:bg-blue-600 hover:bg-opacity-15 flex items-center justify-center gap-1 p-2 text-[13px] md:text-[15px] text-blue-800 border-blue-800 border rounded-full"
+              href="./login.html"
+              >ورود / ثبت نام<svg
+                stroke="currentColor"
+                fill="currentColor"
+                stroke-width="0"
+                viewBox="0 0 24 24"
+                class="text-lg"
+                height="1em"
+                width="1em"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g id="Login">
+                  <g>
+                    <path
+                      d="M20.944,18.432a2.577,2.577,0,0,1-2.729,2.5c-2.153.012-4.307,0-6.46,0a.5.5,0,0,1,0-1c2.2,0,4.4.032,6.6,0,1.107-.016,1.589-.848,1.589-1.838V5.63a1.545,1.545,0,0,0-.969-1.471,3.027,3.027,0,0,0-1.061-.095H11.755a.5.5,0,0,1,0-1c2.225,0,4.465-.085,6.688,0a2.566,2.566,0,0,1,2.5,2.67Z"
+                    ></path>
+                    <path
+                      d="M15.794,12.354a.459.459,0,0,0,.138-.312A.3.3,0,0,0,15.938,12a.29.29,0,0,0-.006-.041.455.455,0,0,0-.138-.313L12.125,7.978a.5.5,0,0,0-.707.707L14.234,11.5H3.492a.5.5,0,0,0,0,1H14.234l-2.816,2.815a.5.5,0,0,0,.707.707Z"
+                    ></path>
+                  </g>
+                </g>
+              </svg>
+            </a>
+          </section>
+        </div>
+      </nav>
+    </header>
+    <main class="pattern relative overflow-hidden">
+      <div class="px-4 max-w-[1300px] m-auto gap-14 flex flex-col">
+        <!-- بنر -->
+        <section
+          class="flex mt-6 lg:mt-0 items-center lg:flex-row flex-col w-full justify-between lg:max-h-[700px] lg:gap-0 gap-10 overflow-hidden"
+        >
+          <div
+            class="flex flex-col items-center w-full lg:items-start justify-center gap-5 sm:gap-8"
+            data-aos="fade-left"
+            data-aos-duration="600"
+          >
+            <div
+              class="flex flex-col items-center justify-center gap-5 sm:gap-8 sm:w-[450px] w-full"
+            >
+              <div class="typewriter">
+                <div>
+                  <h1
+                    class="lg:text-3xl text-justify sm:text-2xl text-xl text-blue-800"
+                  >
+                    بیمه نامه طرح سنوات
+                  </h1>
+                </div>
+              </div>
+              <!-- <div
+                class="sm:text-2xl justify-center lg:justify-start flex items-center gap-1 sm:gap-3"
+              >
+                برای
+                <a href="#" class="button-82-pushable" role="button">
+                  <span class="button-82-shadow"></span>
+                  <span class="button-82-edge"></span>
+                  <span class="button-82-front text-center">
+                    خرید آنلاین / تمدید</span
+                  >
+                </a>
+                کلیک کنید
+              </div>
+              <button id="btn-moshavere" class="button-57" role="button">
+                <span class="text">نیاز به مشاوره داری؟</span
+                ><span>کلیک کنید</span>
+              </button> -->
+            </div>
+          </div>
+
+          <img
+            data-aos="fade-right"
+            data-aos-duration="600"
+            class="pointer-events-none select-none lg:w-[600px] w-full md:w-[550px]"
+            src="./assets/image/banner/Group-personal-vector.jpg"
+            alt="بنر بیمه نامه های عمر و حوادث گروهی"
+          />
+        </section>
+        <!-- درباره بیمه  طرح سنوات سامان -->
+        <section
+          class="flex lg:flex-row flex-col-reverse items-center w-full gap-12 justify-between overflow-hidden py-8"
+        >
+          <img
+            data-aos="fade-left"
+            data-aos-duration="900"
+            class="pointer-events-none select-none lg:w-[500px] w-full md:w-[550px]"
+            src="./assets/image/banner/Personal-insurance-banner2.jpg"
+            alt="بنر بیمه نامه های عمر و حوادث گروهی"
+          />
+          <div
+            class="flex flex-col justify-center gap-2"
+            data-aos="fade-right"
+            data-aos-duration="600"
+          >
+            <div class="flex flex-col gap-2">
+              <h2 class="md:text-2xl text-lg">ویژگی‌های طرح سنوات سامان</h2>
+              <span class="w-20 h-[3px] bg-blue-500"></span>
+            </div>
+
+            <ul
+              class="list-decimal flex flex-col text-justify gap-4 text-gray-700 text-sm sm:text-[16px] mt-3 mr-6"
+            >
+              <li>
+                پرداخت معادل 18 برابر حق بیمه‌پرداخت شده (آخرین حقوق ماهیانه)،
+                به وراث در صورت فوت بیمه شده
+              </li>
+              <li>پرداخت اندوخته سنوات</li>
+              <li>تناسب حق بیمه با افزایش حقوق</li>
+              <li>جدول برنامه‌ریزی بیمه‌ای با در نظر گرفتن حقوق ماهیانه</li>
+              <li>دریافت وام با مناسب‌ترین نرخ بهره</li>
+              <li>
+                پس انداز بخشی از حق بیمه‌پرداخت شده کارکنان در صندوق اندوخته
+              </li>
+              <li>معافیت مالیاتی سرمایه زندگی و اندوخته سرمایه‌گذاری</li>
+              <li>برنامه‌ریزی متناسب با شرایط کاری هر یک از کارکنان</li>
+              <li>
+                پوشش فوت عادی تا 18 برابر مبلغ حق بیمه و فوت حادثی تا 54 برابر
+                میزان حق بیمه
+              </li>
+            </ul>
+          </div>
+        </section>
+        <!-- مزایای طرح سنوات سامان -->
+        <section class="mt-8 relative">
+          <div class="flex flex-col">
+            <div
+              class="flex flex-col text-center items-center justify-center gap-2 md:gap-3 mb-8"
+            >
+              <h2 class="md:text-2xl text-xl">مزایای طرح سنوات سامان</h2>
+              <span
+                data-aos="zoom-in"
+                data-aos-duration="600"
+                class="w-36 h-[3px] bg-blue-500"
+              ></span>
+            </div>
+            <!-- items -->
+            <div
+              class="flex flex-col lg:gap-10 gap-4 justify-between items-center"
+            >
+              <ul
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full text-justify"
+              >
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >1. تناسب حق بیمه با افزایش حقوق
+                    <br />
+                  </span>
+                  <p>
+                    افزایش حق سنوات پرداختی منطبق بر حقوق و مزایای اعلامی وزارت
+                    کار در هر سال می باشد.
+                  </p>
+                </li>
+                <!-- 2 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >2. جدول برنامه‌ریزی بیمه‌ای خاص
+                    <br />
+                  </span>
+                  <p>
+                    پس از در نظر گرفتن حقوق ماهیانه، جدول برنامه‌ریزی بیمه‌ای
+                    متناسب با شرایط هر یک از کارکنان تا سن 80 سالگی تشکیل خواهد
+                    شد و در اختیار کارفرما قرار خواهد گرفت.
+                  </p>
+                </li>
+                <!-- 3 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >3. کنترل شرایط بیمه نامه
+                    <br />
+                  </span>
+                  <p>
+                    یکی از مهمترین ویژگی‌های این طرح کنترل کارفرما به عنوان
+                    بیمه‌گذار بر شرایط و منافع حاصل از این طرح می‌باشد. بدین
+                    ترتیب که با انتخاب این طرح و استفاده از وجوه مربوط به
+                    بازخرید کارکنان برای تأمین مالی این طرح نه تنها می‌تواند
+                    بدون پرداخت هزینه اضافی و با استفاده از معافیت مالیاتی
+                    مزایای جدیدی برای کارکنان خود فراهم آورد، بلکه با کنترل این
+                    وجوه می‌تواند اهرم‌های مدیریتی خود را نیز اعمال نموده و وجوه
+                    مربوطه بازخریدی را به بهترین نحو سرمایه گذاری نمود.
+                  </p>
+                </li>
+
+                <!-- 4 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >4. دریافت وام با مناسب‌ترین نرخ بهره
+                    <br />
+                  </span>
+                  <p>
+                    در طرح سنوات سامان پس از گذشت یکسال، با توجه به مجموع
+                    اندوخته‌های بازخریدی کارکنان، اعتبار وام بانکی برای کارفرما
+                    در نظر گرفته خواهد شد که با استفاده از آن می‌توان از وام
+                    بانکی با حداقل تشریفات اداری و مناسب‌ترین نرخ تسهیلات، بهره
+                    مند شد. برای استفاده از وام، بیمه نامه سنوات تنها ضمانت مورد
+                    نظر شرکت بیمه خواهد بود. این اعتبار می‌تواند به عنوان
+                    امتیازی جهت تشویق یا رفع نیاز مالی کارکنان نیز در نظر گرفته
+                    شود.
+                  </p>
+                </li>
+
+                <!-- 5 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >5. اندوخته‌ای برای آینده
+                    <br />
+                  </span>
+                  <p>
+                    در صورت استفاده از بیمه‌ سنوات، بخش کوچکی از مجموع حق بیمه
+                    پرداخت شده، به عنوان هزینه‌های بیمه‌گری در نظر گرفته می‌شود.
+                    بخش دیگر وجوه، به اندوخته تشکیل شده برای هر یک از کارکنان،
+                    واریز می‌گردد. درآمد کارکنان، میزان اندوخته را تحت تاثیر
+                    قرار می‌دهد. مزایای دریافتی از سوی کارکنان نیز به میزان
+                    درآمد و سالهای خدمت آنان بستگی دارد.
+                  </p>
+                </li>
+
+                <!-- 6 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >6. مزایای مالیاتی
+                    <br />
+                  </span>
+                  <p>
+                    هزینه‌های تخصیص یافته برای طرحهای بیمه‌ای، مساعدتهای مالیاتی
+                    قانونی نیز در پی خواهد داشت. هزینه‌های بیمه‌ای جزو هزینه‌های
+                    قابل قبول مالیاتی بوده و باعث کاهش مالیات بر درآمد بیمه‌گذار
+                    می‌گردد. سرمایه زندگی و اندوخته سرمایه‌گذاری نیز معاف از
+                    هرگونه مالیات هستند. وجوه مربوط به بیمه عمر برخلاف سپرده‌های
+                    بانکی از مالیات بر ارث نیز معاف می‌باشند. لازم به ذکر است در
+                    صورت مشخص بودن وراث نیاز به انحصار وراثت نمی‌باشد.
+                  </p>
+                </li>
+                <!-- 7 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >7. مدیریت اندوخته‌های بازخریدی
+                    <br />
+                  </span>
+                  <p>
+                    نوع سرمایه‌گذاری، مبنای سنوات، مقدار پوشش خطر فوت و استفاده
+                    کنندگان از بیمه‌نامه، با توجه به نظر کارفرمایان، قابل تغییر
+                    می‌باشد. یکی از مزایای بیمه تکمیلی بازنشستگی سامان،
+                    برنامه‌ریزی متناسب با شرایط کاری هر یک از کارکنان است. ارائه
+                    گزارش وضعیت سالانه شفاف که بیانگر پوششهای شرکت بیمه، اعتبار
+                    وام و وضعیت سرمایه‌گذاری در اندوخته هر یک از کارکنان است،
+                    می‌تواند رضایت خاطر بیشتری برای کارکنان شرکتها پدید آورد.
+                    قابلیت جابجایی، به کارمندان اجازه می‌دهد تا مزایای بیمه خود
+                    را به هنگام تغییر شغل، با خود منتقل کنند.
+                  </p>
+                </li>
+                <!-- 8 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="sm:text-sm text-[13px] w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <span class="text-blue-500"
+                    >8. صرفه‌جویی در هزینه‌ها
+                    <br />
+                  </span>
+                  <p>
+                    با توجه به جدید بودن این طرح و با توجه به داشتن پوشش فوت
+                    عادی تا 18 برابر مبلغ حق بیمه و فوت حادثی تا 54 برابر میزان
+                    حق بیمه، امکان جایگزینی بیمه‌نامه عمر و حادثه گروهی با این
+                    طرح و صرفه جویی در هزینه‌های کارفرما وجود خواهد داشت.
+                  </p>
+                </li>
+                <!-- 9 -->
+                <li
+                  data-aos="zoom-in-up"
+                  data-aos-duration="600"
+                  class="md:text-[16px] flex items-center text-center justify-center flex-col md:col-span-2 text-sm w-full p-2 rounded-xl bg-white shadow text-gray-600 sm:leading-9 leading-7"
+                >
+                  <i
+                    class="fa-solid fa-circle-exclamation text-2xl text-blue-500"
+                  ></i>
+                  <p class="mt-1">
+                    لازم به ذکر است حداکثر سن کارکنان برای مشارکت در بیمه تکمیلی
+                    بازنشستگی، 80 سال تمام می‌باشد <br />
+                  </p>
+
+                  <p class="mt-2">
+                    درصورت عدم پرداخت حق بیمه از سوی کارفرما، بیمه‌نامه با
+                    مشارکت شخص بیمه شده و یا بیمه‌گذاران دیگر قابل ادامه
+                    می‌باشد.
+                  </p>
+                </li>
+                <!-- 10 -->
+              </ul>
+
+              <!-- عکس ها -->
+            </div>
+          </div>
+        </section>
+
+        <!-- تعهدات طرح سنوات سامان -->
+        <section class="slick my-8" id="moreaboutus">
+          <div
+            class="flex flex-col text-center items-center justify-center gap-2 md:gap-3 mb-6"
+          >
+            <h2 class="md:text-2xl text-xl">تعهدات طرح سنوات سامان</h2>
+            <span
+              data-aos="zoom-in"
+              data-aos-duration="600"
+              class="md:w-48 w-36 h-[3px] bg-blue-500"
+            ></span>
+          </div>
+
+          <table>
+            <tr>
+              <td>
+                <ul>
+                  <li data-aos="fade-left" data-aos-duration="700">
+                    <span class="text-blue-500"
+                      >1. پوشش سرمایه زندگی معادل 18 برابر آخرین حق بیمه
+                    </span>
+                    <p>
+                      بسیاری از مدیران تمایل دارند تا در صورت فوت یکی از
+                      کارکنان، به نوعی به خانواده وی کمک کنند. با طرح سنوات
+                      سامان در صورت فوت بیمه شده، معادل 18برابر حق بیمه پرداخت
+                      شده (آخرین حقوق ماهیانه)، به وراث کارکنان پرداخت می‌گردد.
+                      سایر منافع اندوخته سنوات نیز علاوه بر سرمایه زندگی، پرداخت
+                      خواهد شد.
+                    </p>
+                  </li>
+                  <li data-aos="fade-left" data-aos-duration="900">
+                    <span class="text-blue-500"> 2. پرداخت اندوخته سنوات </span>
+                    <p>
+                      اندوخته سنوات ذخیره شده، درصورت بازخریدی، بازنشستگی و یا
+                      اتمام قرارداد، با اختیار کارفرما به بیمه شده، پرداخت
+                      می‌گردد. سنوات کامل بازخریدی کارکنان بازخرید شده تا حداکثر
+                      15% از مجموع کارکنان در پایان سال اول تا پنجم پرداخت
+                      می‌گردد. اعتبار استفاده نشده در هر سال، به اعتبار سالهای
+                      بعد اضافه می‌شود. برای مثال اگر کارفرما در سه سال اول، از
+                      اعتبار خود استفاده نکرد، در سال چهارم به میزان 60% مجموع
+                      کارکنان اعتبار خواهد داشت. از سال پنجم به بعد سنوات کامل
+                      کارکنان بازخرید شده تا حداکثر 100% از مجموع کارکنان، قابل
+                      دریافت خواهد بود.
+                    </p>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <div class="animate-pulse-custom">
+                  <div class="card" data-aos="fade-up" data-aos-duration="1100">
+                    <img
+                      src="./assets/image/banner/vecteezy_insurance-paper-insurance-icon-doodle-style_28181131.png"
+                      alt=""
+                      class="w-full sm:max-w-[250px] max-w-[200px]"
+                    />
+                  </div>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li data-aos="fade-right" data-aos-duration="700">
+                    <span class="text-blue-500"> 3. پرداخت اندوخته مازاد </span>
+                    <p>
+                      در پایان هر سال بیمه‌ای، با توجه به نرخ سود قطعی صندوق
+                      سرمایه گذاری انتخاب شده، امکان تشکیل اندوخته مازاد وجود
+                      دارد که بر اساس مابه تفاوت اندوخته فنی با اندوخته سنوات،
+                      محاسبه شده و در صورت تمایل بیمه گذار، قابل پرداخت می‌باشد.
+                    </p>
+                  </li>
+                  <li data-aos="fade-right" data-aos-duration="900">
+                    <span class="text-blue-500"> 4. گزارش عملکرد سالیانه</span>
+                    <p>
+                      اندوخته‌های بازخریدی با گذر زمان رشد فزاینده خواهد داشت و
+                      علاوه بر افزایش اعتبار وام، به صورت یکجا و یا مستمری نیز
+                      قابل استفاده خواهند بود. کارکنان متعهد امروز سازمان، در
+                      دوران سالمندی و در شرایطی که ممکن است بواسطه کهولت سن و
+                      نیاز به مراقبت‌های خاص با هزینه‌های اضافی مواجه باشند،
+                      می‌توانند با استفاده از این منابع دغدغه‌های مالی خود را
+                      برطرف نمایند. طرح سنوات سامان، پس‌اندازی مناسب برای تعهدات
+                      و هزینه‌های دوران استراحت پس از کار خواهد بود.
+                    </p>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </section>
+        <!-- جداول برنامه ریزی طرح سنوات -->
+        <section class="py-10">
+          <div
+            class="flex flex-col text-center items-center justify-center gap-2 md:gap-3 mb-6"
+          >
+            <h2 class="md:text-2xl text-xl">جداول برنامه ریزی طرح سنوات</h2>
+            <p class="text-justify sm:px-4 text-sm">
+              در جدول‌های زیر،
+              <span class="font-bold text-blue-500">برنامه‌ریزی سنوات</span>
+              برای حق بیمه 57,000,000 ریال و 40,000,000 ریال در شروع قرارداد و
+              نرخ رشد حقوق 30% در سال محاسبه شده است
+            </p>
+            <span
+              data-aos="zoom-in"
+              data-aos-duration="600"
+              class="md:w-48 w-36 h-[3px] bg-blue-500"
+            ></span>
+          </div>
+          <div class="flex w-full flex-col justify-center text-center">
+            <!-- ایتم 1 -->
+            <div class="my-6 flex flex-col">
+              <p class="text-lg">
+                جدول طرح سنوات بیمه سامان با حق مشارکت فرضی 57،۰۰۰،۰۰۰ ریال
+              </p>
+
+              <div class="shadow-lg">
+                <table class="table">
+                  <thead>
+                    <th>سال بیمه ای</th>
+                    <th>سال سنوات</th>
+                    <th>حق مشارکت هرسال با تعدیل فرضی 30 درصد</th>
+                    <th>جمع حق مشارکت پرداختی</th>
+                    <th>سرمایه فوت هرسال با تعدیل فرضی 30 درصد</th>
+                    <th>اندوخته سنوات در پایان هرسال</th>
+                    <th>
+                      اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال
+                      اخر)
+                    </th>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td data-label="سال بیمه ای">1</td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        2
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        3
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        4
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        5
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        6
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        7
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        8
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        9
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        10
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        20
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        25
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        30
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <!--  2 ایتم   -->
+            <div class="my-6 flex flex-col">
+              <p class="text-lg">
+                جدول طرح سنوات بیمه سامان با حق مشارکت فرضی 40،۰۰۰،۰۰۰ ریال
+              </p>
+
+              <div class="shadow-lg">
+                <table class="table">
+                  <thead>
+                    <th>سال بیمه ای</th>
+                    <th>سال سنوات</th>
+                    <th>حق مشارکت هرسال با تعدیل فرضی 30 درصد</th>
+                    <th>جمع حق مشارکت پرداختی</th>
+                    <th>سرمایه فوت هرسال با تعدیل فرضی 30 درصد</th>
+                    <th>اندوخته سنوات در پایان هرسال</th>
+                    <th>
+                      اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال
+                      اخر)
+                    </th>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td data-label="سال بیمه ای">1</td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        2
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        3
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        4
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        5
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        6
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        7
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        8
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        9
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        10
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        20
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        25
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        data-label="سال بیمه ای
+"
+                      >
+                        30
+                      </td>
+                      <td data-label="سال سنوات">4,829,760 ریال</td>
+                      <td data-label="حق مشارکت هرسال با تعدیل فرضی 30 درصد">
+                        5,054,400 ریال
+                      </td>
+                      <td data-label="جمع حق مشارکت پرداختی	">5,840,640 ریال</td>
+                      <td data-label="سرمایه فوت هرسال با تعدیل فرضی 30 درصد	">
+                        4,717,440 ریال
+                      </td>
+                      <td data-label="اندوخته سنوات در پایان هرسال">
+                        4,043,520 ریال
+                      </td>
+                      <td
+                        data-label="اندوخته مازاد پایان هرسال (بر اساس متوسط سود قطعی 5 سال اخر)
+"
+                      >
+                        3,818,880 ریال
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <!--  -->
+          </div>
+        </section>
+      </div>
+
+      <!-- فرم مشاوره -->
+      <!-- <section id="moshavere " class="shadow relative">
+        <div
+          class="max-w-[1300px] m-auto flex flex-col gap-4 mt-10 p-4 rounded-xl"
+        >
+          <div class="flex flex-col gap-2 sm:gap-3 xl:m-0 mb-2">
+            <h2
+              class="z-0 xl:text-[25px] md:text-2xl sm:text-[20px] text-[18px]"
+            >
+              فرم درخواست مشاوره
+            </h2>
+            <span class="z-0 w-14 h-[3px] bg-blue-800"></span>
+          </div>
+          <h3 class="z-0 mb-5 text-sm sm:text-[16px] text-gray-800">
+            جهت دریافت مشاوره تلفنی رایگان، لطفاً فرم زیر را تکمیل و ارسال
+            نمایید.
+          </h3>
+
+          <form class="z-0">
+            <div class="flex flex-col">
+              <div class="flex flex-wrap md:gap-5">
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    for="name"
+                    class="flex items-center justify-center gap-1"
+                    >نام و نام خانوادگی
+                    <span class="text-red-600 mt-2 text-lg">*</span></label
+                  >
+                  <input type="text" id="name" name="name" />
+                </div>
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    class="flex items-center justify-center gap-1"
+                    for="nationalId"
+                    >کد ملی
+                    <span class="text-red-600 mt-2 text-lg">*</span>
+                  </label>
+                  <input type="text" id="nationalId" name="nationalId" />
+                </div>
+              </div>
+              <div class="flex flex-wrap md:gap-5">
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    for="mahsole"
+                    class="flex items-center justify-center gap-1"
+                    >محصول مورد نظر
+                    <span class="text-red-600 mt-2 text-lg">*</span></label
+                  >
+                  <select id="mahsole" name="mahsole">
+                    <option value="0"></option>
+                    <option value="1">بیمه نامه سنوات</option>
+                  </select>
+                </div>
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    class="flex items-center justify-center gap-1"
+                    for="phoneNumber"
+                    >تلفن همراه
+                    <span class="text-red-600 mt-2 text-lg">*</span>
+                  </label>
+                  <input type="tel" id="phonenumber" name="phoneNumber" />
+                </div>
+              </div>
+              <div class="flex flex-wrap md:gap-5">
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    class="flex items-center justify-center gap-1"
+                    for="ostan"
+                    >استان محل سکونت
+                    <span class="text-red-600 mt-2 text-lg">*</span>
+                  </label>
+                  <select
+                    id="provinces"
+                    name="state"
+                    onChange="irancitylist(this.value);"
+                  >
+                    <option value="0">لطفا استان را انتخاب نمایید</option>
+                    <option value="تهران">تهران</option>
+                    <option value="گیلان">گیلان</option>
+                    <option value="آذربایجان شرقی">آذربایجان شرقی</option>
+                    <option value="خوزستان">خوزستان</option>
+                    <option value="فارس">فارس</option>
+                    <option value="اصفهان">اصفهان</option>
+                    <option value="خراسان رضوی">خراسان رضوی</option>
+                    <option value="قزوین">قزوین</option>
+                    <option value="سمنان">سمنان</option>
+                    <option value="قم">قم</option>
+                    <option value="مرکزی">مرکزی</option>
+                    <option value="زنجان">زنجان</option>
+                    <option value="مازندران">مازندران</option>
+                    <option value="گلستان">گلستان</option>
+                    <option value="اردبیل">اردبیل</option>
+                    <option value="آذربایجان غربی">آذربایجان غربی</option>
+                    <option value="همدان">همدان</option>
+                    <option value="کردستان">کردستان</option>
+                    <option value="کرمانشاه">کرمانشاه</option>
+                    <option value="لرستان">لرستان</option>
+                    <option value="بوشهر">بوشهر</option>
+                    <option value="کرمان">کرمان</option>
+                    <option value="هرمزگان">هرمزگان</option>
+                    <option value="چهارمحال و بختیاری">
+                      چهارمحال و بختیاری
+                    </option>
+                    <option value="یزد">یزد</option>
+                    <option value="سیستان و بلوچستان">سیستان و بلوچستان</option>
+                    <option value="ایلام">ایلام</option>
+                    <option value="کهگلویه و بویراحمد">
+                      کهگلویه و بویراحمد
+                    </option>
+                    <option value="خراسان شمالی">خراسان شمالی</option>
+                    <option value="خراسان جنوبی">خراسان جنوبی</option>
+                    <option value="البرز">البرز</option>
+                  </select>
+                </div>
+                <div class="field md:w-[calc(50%-10px)] w-full">
+                  <label
+                    for="shahr"
+                    class="flex items-center justify-center gap-1"
+                    >شهر محل سکونت
+                    <span class="text-red-600 mt-2 text-lg">*</span></label
+                  >
+                  <select name="city" id="city">
+                    <option value="0">لطفا استان را انتخاب نمایید</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field w-full">
+                <label
+                  for="tozih"
+                  class="flex items-center justify-center gap-1"
+                  >توضیحات
+                  <span class="text-red-600 mt-2 text-lg">*</span></label
+                >
+                <textarea
+                  class="w-full"
+                  rows="4"
+                  name="tozih"
+                  id="tozih"
+                ></textarea>
+              </div>
+              <div
+                class="flex sm:items-end items-center justify-center sm:justify-end"
+              >
+                <button class="btn-submit" type="submit">
+                  ثبت درخواست مشاوره
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section> -->
+
+      <!-- سوالات متداول -->
+      <!-- <div class="p-4 max-w-[1300px] my-7 m-auto lg:gap-10 gap-4 flex flex-col">
+        <section>
+          <div class="flex flex-col gap-1 sm:gap-2 xl:m-0 mb-2">
+            <h2 class="xl:text-[25px] md:text-2xl sm:text-[20px] text-[18px]">
+              سوالات متداول
+            </h2>
+            <span class="w-14 h-[3px] bg-blue-800"></span>
+          </div>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <span class="accordion-title">
+                  آیا خسارت فوت بر اثر بیماری در بیمه عمر گروهی پرداخت می شود؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  ابتلا به بیماری های صعب العلاج که زمان شروع آن پیش از زمان اخذ
+                  بیمه باشد جزء استثنائات این بیمه است و خسارت در این حالت غیر
+                  قابل پرداخت است.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-1" aria-expanded="false">
+                <span class="accordion-title">
+                  حداقل تعداد نفرات جهت این بیمه نامه چقدر است ؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  حداقل 20 نفر و لازم است مشخصات کامل شناسنامه ای افراد ارائه
+                  گردد.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-2" aria-expanded="false">
+                <span class="accordion-title">
+                  مدت زمان بیمه های عمر و حوادث گروهی چقدر است ؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>مانند اکثر بیمه ها گروهی یکساله میباشد.</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-3" aria-expanded="false">
+                <span class="accordion-title">
+                  آیا هزینه های درمانی در بیمه نامه حوادث گروهی قابل پرداخت است
+                  ؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  در این بیمه نامه آیتمی به نام " هزینه پزشکی وجود دارد" که فقط
+                  هزینه های درمان ناشی از وقوع حادثه در زمان بیمه را پوشش می
+                  دهد. حداکثر سقف این پوشش 10% سرمایه فوت می باشد و حق بیمه آن
+                  جداگانه محاسبه میشود.
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-2" aria-expanded="false">
+                <span class="accordion-title">
+                  آیا بیمه ی عمر شامل بیمه ی خدمات درمانی و تکمیلی هم میشود؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>خیر</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-4" aria-expanded="false">
+                <span class="accordion-title">
+                  مدارک مورد لزوم جهت پرداخت خسارت در بیمه عمر اعلام نمایید ؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <ul
+                  class="list-decimal flex flex-col text-justify gap-3 p-2 text-gray-700 text-sm sm:text-[16px] mt-3 mr-6"
+                >
+                  <li>گواهی فوت صادره از طرف پزشک معالج یا پزشکی قانونی</li>
+                  <li>گواهی وفات</li>
+                  <li>
+                    گزارش مشروع حادثه ( در صورت وقوع حادثه ) از مقامات ذیصلاح .
+                  </li>
+                  <li>فتوکپی برابر با اصل از کلیه صفحات شناسنامه .</li>
+                  <li>
+                    فتوکپی گواهی نامه رانندگی ( در صورتیکه علت حادثه تصادف و
+                    بیمه شده هنگام حادثه مسئولیت وسیله نقلیه مورد نظر را بعهده
+                    داشته باشد .
+                  </li>
+                  <li>
+                    در بیمه های گروهی مدارک زیر نیز مورد نیاز است:<br />
+                    نامه اعلام خسارت از طرف بیمه گذار
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-5" aria-expanded="false">
+                <span class="accordion-title">
+                  پس از وقوع خطر ( فوت – نقص عضو و یا هزینه پزشکی ) وظیفه بیمه
+                  گذار چیست ؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  بلافاصله پس از وقوع خسارت ( ظرف مدت 5 روز در صورت وقوع حادثه و
+                  15 روز در صورت وقوع فوت عادی) مراتب را به شرکت بیمه اعلام و
+                  متعاقبا نسبت به تکمیل مدارک اقدام نماید .
+                </p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button id="accordion-button-5" aria-expanded="false">
+                <span class="accordion-title">
+                  غرامت فوت در وجه چه کسی پرداخت می شود ؟
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-content">
+                <p>
+                  بیمه گذار موظف است هنگام خرید بیمه نامه ذینفع ( استفاده کننده
+                  یا استفاده کنندگان ) را تعیین نماید و در صورت مشخص نبودن
+                  استفاده کنندگان سرمایه بیمه نامه بین وراث قانونی بیمه شده
+                  پرداخت خواهد شد
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div> -->
+    </main>
+    <!-- بازگشت به بالا -->
+    <button class="button-back" id="bazgasht">
+      <svg class="svgIcon" viewBox="0 0 384 512">
+        <path
+          d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
+        ></path>
+      </svg>
+    </button>
+    <!-- فوتر -->
+    <footer
+      class="bg-white relative z-20 text-white border-t-gray-300 border-t overflow-hidden"
+    >
+      <div
+        class="absolute inset-x-0 -z-10 top-[-10rem] transform-gpu overflow-hidden sm:top-[-10rem]"
+        aria-hidden="true"
+      >
+        <div
+          class="relative aspect-[10/1000] w-full max-w-none bg-gradient-to-l opacity-90 from-[#0b216d] to-[#0284fc] left-0"
+        ></div>
+      </div>
+      <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="lg:flex md:justify-between">
+          <div
+            class="w-full lg:max-w-[300px] flex gap-4 lg:gap-0 flex-col lg:justify-evenly p-2 mb-6 lg:mb-0"
+          >
+            <div
+              class="w-full lg:max-w-[300px] flex gap-4 lg:gap-0 flex-col lg:justify-evenly p-2 mb-6 lg:mb-0"
+            >
+              <div class="flex items-center mb-2">
+                <img
+                  alt="لگو بیمه سامان"
+                  loading="lazy"
+                  width="160"
+                  height="64"
+                  decoding="async"
+                  data-nimg="1"
+                  class="bg-white p-2 rounded-xl w-[70px]"
+                  style="color: transparent"
+                  src="./assets/image/logo/main.webp"
+                />
+              </div>
+              <p class="text-[16px] ml-6 md:text-justify">
+                ارائه خدمات بیمه‌ای متنوع و با کیفیت به اشخاص حقیقی و حقوقی در
+                منطقه با رویکرد نوآورانه، ماموریت ما در راه رسیدن به آرمان و چشم
+                انداز بیمه سامان است.
+              </p>
+            </div>
+          </div>
+          <div class="w-full grid gap-8 md:gap-2 sm:grid-cols-2 md:grid-cols-3">
+            <div class="flex flex-col gap-2">
+              <a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  ><svg
+                    stroke="currentColor"
+                    fill="currentColor"
+                    stroke-width="0"
+                    viewBox="0 0 24 24"
+                    class="text-3xl"
+                    height="1em"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g id="Link">
+                      <g>
+                        <path
+                          d="M10.9,8a4.055,4.055,0,0,1,1.352.135,2.511,2.511,0,0,1-.7,4.863.5.5,0,0,0,0,1,3.508,3.508,0,0,0,2.944-5.2A3.557,3.557,0,0,0,11.434,7H5.59A3.5,3.5,0,0,0,5.4,14c.724.041,1.458,0,2.183,0a.5.5,0,0,0,0-1h0c-1.323,0-2.915.262-3.891-.843A2.522,2.522,0,0,1,5.59,8Z"
+                        ></path>
+                        <path
+                          d="M18.41,17a3.5,3.5,0,0,0,.192-6.994c-.724-.041-1.458,0-2.183,0a.5.5,0,0,0,0,1h0c1.323,0,2.915-.262,3.891.843A2.522,2.522,0,0,1,18.41,16H13.1a4.055,4.055,0,0,1-1.352-.135,2.511,2.511,0,0,1,.7-4.863.5.5,0,0,0,0-1,3.508,3.508,0,0,0-2.944,5.2A3.557,3.557,0,0,0,12.566,17Z"
+                        ></path>
+                      </g>
+                    </g></svg
+                  >لینک های پربازدید</span
+                ></a
+              >
+              <a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="./aboutUs.html"
+              >
+                <span class="flex items-center gap-1"> درباره ما </span>
+              </a>
+              <a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="./faq.html"
+                ><span class="flex items-center gap-1">سوالات متداول</span></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >دریافت نمایندگی بیمه سامان</span
+                ></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >شعب و مراکز پرداخت خسارت</span
+                ></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >ثبت انتقادات و نارضایتی ها</span
+                ></a
+              ><a
+                class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                href="#"
+                ><span class="flex items-center gap-1"
+                  >آیین‌نامه گزارشگری و افشای اطلاعات</span
+                ></a
+              >
+            </div>
+            <div>
+              <div class="w-full flex flex-col gap-2">
+                <a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="#"
+                  ><span class="flex items-center gap-1"
+                    ><svg
+                      stroke="currentColor"
+                      fill="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 512 512"
+                      class="text-3xl"
+                      height="1em"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M436.9 364.8c-14.7-14.7-50-36.8-67.4-45.1-20.2-9.7-27.6-9.5-41.9.8-11.9 8.6-19.6 16.6-33.3 13.6-13.7-2.9-40.7-23.4-66.9-49.5-26.2-26.2-46.6-53.2-49.5-66.9-2.9-13.8 5.1-21.4 13.6-33.3 10.3-14.3 10.6-21.7.8-41.9C184 125 162 89.8 147.2 75.1c-14.7-14.7-18-11.5-26.1-8.6 0 0-12 4.8-23.9 12.7-14.7 9.8-22.9 18-28.7 30.3-5.7 12.3-12.3 35.2 21.3 95 27.1 48.3 53.7 84.9 93.2 124.3l.1.1.1.1c39.5 39.5 76 66.1 124.3 93.2 59.8 33.6 82.7 27 95 21.3 12.3-5.7 20.5-13.9 30.3-28.7 7.9-11.9 12.7-23.9 12.7-23.9 2.9-8.1 6.2-11.4-8.6-26.1z"
+                      ></path></svg
+                    ><span class=""></span>تماس با بیمه سامان</span
+                  ></a
+                ><a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="#"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">آدرس :</span>ادرس شرکت</span
+                  ></a
+                ><a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="#"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">کد پستی :</span>165519650</span
+                  ></a
+                ><a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="tel:0123456789"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">تلفن :</span>0123456789</span
+                  ></a
+                >
+                <a
+                  class="first-of-type:cursor-default first-of-type:text-[18px] first-of-type:hover:scale-100 first-of-type:mb-1 text-[15px] hover:scale-105 transition-all duration-75"
+                  href="mailto:bime@gmail.com"
+                  ><span class="flex items-center gap-1"
+                    ><span class="">ایمیل:</span>bime@gmail.com</span
+                  ></a
+                >
+              </div>
+            </div>
+            <div
+              class="w-full flex flex-col gap-4 justify-start sm:col-span-2 md:col-span-1"
+            >
+              <h2 class="text-3xl">با ما در ارتباط باشید</h2>
+              <span class="text-[14px]"
+                >عضو خبرنامه ما شوید و 10% تخفیف دریافت کنید</span
+              >
+              <div
+                class="flex flex-col gap-1 bg-white p-2 rounded-lg shadow-2xl"
+              >
+                <form action="" class="flex gap-1">
+                  <input
+                    style="box-shadow: rgba(99, 99, 99, 0.288) 0px 2px 8px 0px"
+                    class="p-1 w-full outline-none text-black rounded-lg md:text-[12px] lg:text-[14px]"
+                    type="text"
+                    id="email-id"
+                    oninput="checker()"
+                    placeholder="ایمیل شما"
+                  />
+
+                  <button
+                    type="submit"
+                    disabled="true"
+                    id="btnSumbit"
+                    class="p-[10px_20px] bg-gray-300 text-black rounded-lg hover:bg-blue-100 transition-all"
+                  >
+                    ثبت
+                  </button>
+                </form>
+                <p id="error-msg" class="error-msg">ایمیل وارد شده صحیح نیست</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="my-6 border-gray-200 sm:mx-auto lg:my-8" />
+        <!-- صفحات مجازی -->
+        <div
+          class="flex items-center justify-between md:flex-row flex-col gap-4"
+        >
+          <div class="flex items-center justify-center gap-3 text-2xl">
+            <a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 448 512"
+                  class="hover:text-green-400 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                  ></path></svg></span></a
+            ><a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 496 512"
+                  class="hover:text-blue-500 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M248 8C111 8 0 119 0 256s111 248 248 248 248-111 248-248S385 8 248 8zm121.8 169.9l-40.7 191.8c-3 13.6-11.1 16.9-22.4 10.5l-62-45.7-29.9 28.8c-3.3 3.3-6.1 6.1-12.5 6.1l4.4-63.1 114.9-103.8c5-4.4-1.1-6.9-7.7-2.5l-142 89.4-61.2-19.1c-13.3-4.2-13.6-13.3 2.8-19.7l239.1-92.2c11.1-4 20.8 2.7 17.2 19.5z"
+                  ></path></svg></span></a
+            ><a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 448 512"
+                  class="hover:text-purple-500 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                  ></path></svg></span></a
+            ><a href="#"
+              ><span class="flex items-center gap-1 text-3xl"
+                ><svg
+                  stroke="currentColor"
+                  fill="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 512 512"
+                  class="hover:text-blue-500 transition-all"
+                  height="1em"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"
+                  ></path></svg></span
+            ></a>
+          </div>
+          <!-- متن قانونی -->
+          <span class="lg:text-[16px] text-[14px] text-center"
+            >© کلیه حقوق مادی و معنوی محفوظ و متعلق به بیمه سامان می باشد.</span
+          >
+          <!-- نماد -->
+          <div class="flex items-center gap-3">
+            <img
+              class="lg:w-[100px] lg:h-[100px] w-[80px] h-[80px] bg-white rounded-2xl p-1"
+              src="assets/namad/76eb2c2e1a3c5161bd99a53d9690ca0b.png"
+              alt="نماد"
+            />
+            <img
+              class="lg:w-[100px] lg:h-[100px] w-[80px] h-[80px] bg-white rounded-2xl p-1"
+              src="assets/namad/logo.png"
+              alt="نماد"
+            />
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/jquery/jquery-3.7.1.js"></script>
+    <script src="./js/animation/aos.js"></script>
+    <script src="./js/sweetalert/sweetalert2.all.min.js"></script>
+    <script src="./js/globals.js"></script>
+    <script src="./js/city/city.js"></script>
+    <script src="./js/sanavat-insurance.js"></script>
+  </body>
+</html>
